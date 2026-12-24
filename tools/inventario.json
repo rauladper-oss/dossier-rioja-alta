@@ -1,0 +1,579 @@
+{
+"parques": {
+"haro": "C/ Travesía de Comercio 2, Pol. Entrecarreteras, Haro",
+"najera": "Ctra. Huércanos s/n, Nájera"
+},
+"empresas": [
+{
+"n": "Arplas",
+"act": "Plásticos, resinas y caucho",
+"dir": "C/ Agricultura 9, Pol. Entrecarreteras, Haro",
+"z": "HA",
+"cat": "plasticos"
+},
+{
+"n": "Igar Flex",
+"act": "Plástico flexible (por confirmar)",
+"dir": "C/ Industria 17, Pol. Entrecarreteras, Haro",
+"z": "HA",
+"cat": "plasticos"
+},
+{
+"n": "Agroquímicos Arce",
+"act": "Fitosanitarios",
+"dir": "C/ Industria 6, Pol. Entrecarreteras, Haro",
+"z": "HA",
+"cat": "fitosanitarios"
+},
+{
+"n": "Agromendoza Fitosanitarios",
+"act": "Fitosanitarios",
+"dir": "C/ Industria 26, Pol. Entrecarreteras, Haro",
+"tel": "941310630",
+"z": "HA",
+"cat": "fitosanitarios"
+},
+{
+"n": "Dolmar Productos Enológicos",
+"act": "Productos enológicos",
+"dir": "C/ Industria 22, Pol. Entrecarreteras, Haro",
+"tel": "941303730",
+"z": "HA",
+"cat": "enologicos"
+},
+{
+"n": "Gon-Cruz",
+"act": "Biocidas (ROESB)",
+"dir": "C/ Abedules 130, Pol. Fuenteciega, Haro",
+"tel": "941310727",
+"z": "HB",
+"cat": "enologicos"
+},
+{
+"n": "Vinagrerías de Haro",
+"act": "Vinagres y alcoholes",
+"dir": "C/ La Ventilla 42, Haro",
+"tel": "941303552",
+"z": "HB",
+"cat": "alcohol"
+},
+{
+"n": "Recirsa",
+"act": "Gestor residuos no peligrosos",
+"dir": "Pol. Fuente Ciega 1, Haro",
+"tel": "941311083",
+"z": "HB",
+"cat": "residuos"
+},
+{
+"n": "Valoriza Servicios Medioambientales",
+"act": "Servicios medioambientales",
+"dir": "C/ Los Álamos 61, Pol. Fuenteciega, Haro",
+"tel": "941305151",
+"z": "HB",
+"cat": "residuos"
+},
+{
+"n": "Carpintería Sada",
+"act": "Carpintería madera",
+"dir": "C/ Robles 52-53, Pol. Fuente Ciega, Haro",
+"z": "HB",
+"cat": "madera"
+},
+{
+"n": "PV Gómez",
+"act": "Carpintería",
+"dir": "C/ Los Fresnos 105-106, Pol. Fuente Ciega, Haro",
+"z": "HB",
+"cat": "madera"
+},
+{
+"n": "Vintersa",
+"act": "Carpintería/ventanas",
+"dir": "C/ Ventilla 77-79, Haro",
+"z": "HD",
+"cat": "metal"
+},
+{
+"n": "Barnices y Pinturas Modernas",
+"act": "Fabricación pinturas, esmaltes, barnices",
+"dir": "C/ San Fernando 116, Nájera",
+"tel": "941410000",
+"z": "NA",
+"cat": "pinturas"
+},
+{
+"n": "Anguiano Poliuretanos",
+"act": "Poliuretano",
+"dir": "Ctra. Logroño km 23,9, Nájera",
+"z": "NB",
+"cat": "poliuretano"
+},
+{
+"n": "Artesanías Montejo",
+"act": "Poliéster",
+"dir": "Pol. Cascajares s/n, Nájera",
+"z": "NB",
+"cat": "plasticos"
+},
+{
+"n": "Alna",
+"act": "Carpintería poliuretano",
+"dir": "C/ San Fernando 128 pab. 3, Nájera",
+"z": "NA",
+"cat": "madera"
+},
+{
+"n": "Alufel",
+"act": "Carpintería",
+"dir": "Ctra. Logroño km 22, Pol. Cascajares, Nájera",
+"z": "NB",
+"cat": "metal"
+},
+{
+"n": "Muebles Núñez",
+"act": "Fabricación muebles",
+"dir": "Ctra. N-120, Nájera",
+"tel": "941363997",
+"z": "NB",
+"cat": "madera"
+},
+{
+"n": "Jesús Magaña",
+"act": "Muebles",
+"dir": "C/ San Fernando 104, Nájera",
+"tel": "941362258",
+"z": "NA",
+"cat": "madera"
+},
+{
+"n": "Mesinor",
+"act": "(por confirmar)",
+"dir": "C/ de la Finca B16, Pol. San Lázaro, Santo Domingo",
+"tel": "941340043",
+"z": "NC"
+},
+{
+"n": "Productos y Materiales de Exportación",
+"act": "Cintas textiles",
+"dir": "Pol. San Lázaro, Santo Domingo",
+"z": "NC",
+"cat": "textil"
+},
+{
+"n": "Maderas La Calzada",
+"act": "Madera",
+"dir": "C/ Margubete 23, Santo Domingo",
+"z": "NC",
+"cat": "madera"
+},
+{
+"n": "Agroindustrial San Lázaro",
+"act": "Maquinaria agrícola",
+"dir": "C/ del Silo E8, Pol. San Lázaro, Santo Domingo",
+"tel": "941340064",
+"z": "NC",
+"cat": "maquinaria"
+},
+{
+"n": "Aluvyp",
+"act": "Carpintería aluminio y PVC",
+"dir": "C/ del Silo 2, Pol. San Lázaro, Santo Domingo",
+"tel": "941343403",
+"z": "NC",
+"cat": "metal"
+},
+{
+"n": "Rhialtec",
+"act": "Hierros y aluminios",
+"dir": "C/ La Industria 1, Pol. San Lázaro, Santo Domingo",
+"tel": "941342740",
+"z": "NC",
+"cat": "metal"
+},
+{
+"n": "Garnica Plywood",
+"act": "Tablero contrachapado",
+"dir": "Camino de Berceo s/n, Baños de Río Tobía",
+"z": "ND",
+"cat": "tablero"
+},
+{
+"n": "Amando Loza",
+"act": "Embutidos y secadero",
+"dir": "C/ San Juan 32, Baños de Río Tobía",
+"tel": "941374000",
+"z": "ND",
+"cat": "alimentaria"
+},
+{
+"n": "Embutidos Villoslada / Dany",
+"act": "Embutidos",
+"dir": "Calleja del Río s/n, Baños de Río Tobía",
+"tel": "941374398",
+"z": "ND",
+"cat": "alimentaria"
+},
+{
+"n": "Embutidos G. Sobrón",
+"act": "Embutidos",
+"dir": "Travesía Centro 1, Baños de Río Tobía",
+"tel": "941374023",
+"z": "ND",
+"cat": "alimentaria"
+},
+{
+"n": "Hijos de Faustino Ortiz",
+"act": "Embutidos",
+"dir": "Baños de Río Tobía",
+"z": "ND",
+"cat": "alimentaria"
+},
+{
+"n": "Mantas Ezcaray (Hijos de Cecilio Valgañón)",
+"act": "Textil",
+"dir": "Ezcaray",
+"z": "NE",
+"cat": "textil"
+},
+{
+"n": "García Hermanos",
+"act": "(por confirmar)",
+"dir": "Ezcaray",
+"z": "NE"
+},
+{
+"n": "Grupo Euroseating",
+"act": "Butacas",
+"dir": "Ezcaray",
+"z": "NE",
+"cat": "butacas"
+},
+{
+"n": "Prosma (Procesados Industriales en Madera)",
+"act": "Madera",
+"dir": "Tricio",
+"z": "NF",
+"cat": "madera"
+},
+{
+"n": "Conservas y Pimientos Marnal",
+"act": "Conservas",
+"dir": "Tricio",
+"z": "NF",
+"cat": "alimentaria"
+},
+{
+"n": "Cerealistas Riojanos",
+"act": "Cereal/silos",
+"dir": "Tricio",
+"z": "NF",
+"cat": "cereal"
+},
+{
+"n": "Maderas y Tableros del Oja (Madetosa)",
+"act": "Tableros",
+"dir": "Casalarreina",
+"z": "HE",
+"cat": "tablero"
+},
+{
+"n": "Embutidos Briones",
+"act": "Embutidos",
+"dir": "Briones",
+"z": "HE",
+"cat": "alimentaria"
+},
+{
+"n": "Marqués de Cáceres (Unión Vitivinícola)",
+"act": "Bodega",
+"dir": "Ctra. Logroño s/n, Cenicero",
+"tel": "941454000",
+"z": "NF",
+"cat": "bodega"
+},
+{
+"n": "Bodegas Riojanas",
+"act": "Bodega",
+"dir": "Cenicero",
+"z": "NF",
+"cat": "bodega"
+},
+{
+"n": "Alberto Gutiérrez Andrés",
+"act": "Bodega de crianza",
+"dir": "Las Cuevas 28, Haro",
+"z": "HD",
+"cat": "bodega",
+"tel": "941310023"
+},
+{
+"n": "Bodegas Bilbaínas",
+"act": "Bodega de crianza",
+"dir": "Barrio de la Estación 3, Haro",
+"z": "HC",
+"cat": "bodega",
+"tel": "941310147"
+},
+{
+"n": "Bodegas Carlos Serres",
+"act": "Bodega de crianza",
+"dir": "Avda. de Santo Domingo 40, Haro",
+"z": "HD",
+"cat": "bodega",
+"tel": "941310279"
+},
+{
+"n": "Bodegas I. Colina Salazar",
+"act": "Bodega de crianza",
+"dir": "Linares Rivas 69, Haro",
+"z": "HD",
+"cat": "bodega",
+"tel": "941311541"
+},
+{
+"n": "Grupo Conde de Haro",
+"act": "Bodega de crianza",
+"dir": "C/ Pardo 7, Haro",
+"z": "HD",
+"cat": "bodega",
+"tel": "941303088"
+},
+{
+"n": "Cooperativa Virgen de la Vega",
+"act": "Bodega de crianza",
+"dir": "Avda. de Santo Domingo s/n, Haro",
+"z": "HD",
+"cat": "bodega",
+"tel": "941310729"
+},
+{
+"n": "CVNE",
+"act": "Bodega de crianza",
+"dir": "Avda. Costa del Vino 21, Haro",
+"z": "HC",
+"cat": "bodega",
+"tel": "941304800"
+},
+{
+"n": "Federico Paternina",
+"act": "Bodega de crianza",
+"dir": "Avda. de Santo Domingo 11, Haro",
+"z": "HD",
+"cat": "bodega",
+"tel": "941310550"
+},
+{
+"n": "Bodegas Fernández Pampliega",
+"act": "Bodega de crianza",
+"dir": "Santo Tomás 15, Haro",
+"z": "HD",
+"cat": "bodega",
+"tel": "941311092"
+},
+{
+"n": "Bodegas Ibaiondo",
+"act": "Bodega de crianza",
+"dir": "Avda. Costa del Vino 7, Haro",
+"z": "HC",
+"cat": "bodega",
+"tel": "941312162"
+},
+{
+"n": "La Rioja Alta S.A.",
+"act": "Bodega de crianza",
+"dir": "Avda. de Vizcaya 8, Haro",
+"z": "HC",
+"cat": "bodega",
+"tel": "941310346"
+},
+{
+"n": "Bodegas Manzanos Haro",
+"act": "Bodega de crianza",
+"dir": "C/ Cuevas 32, Haro",
+"z": "HD",
+"cat": "bodega",
+"tel": "651363673"
+},
+{
+"n": "Marqués de Tomares",
+"act": "Bodega de crianza",
+"dir": "C/ Cuevas 4, Haro",
+"z": "HD",
+"cat": "bodega",
+"tel": "941304033"
+},
+{
+"n": "Bodegas Martínez Lacuesta",
+"act": "Bodega de crianza",
+"dir": "Paraje de Ubieta s/n, Haro",
+"z": "HD",
+"cat": "bodega",
+"tel": "941310050"
+},
+{
+"n": "Miguel Atucha Ordeñana",
+"act": "Bodega de crianza",
+"dir": "C/ Cantarranas s/n, Haro",
+"z": "HD",
+"cat": "bodega",
+"tel": "941312380"
+},
+{
+"n": "Bodegas Muga",
+"act": "Bodega de crianza",
+"dir": "Avda. de Vizcaya 2, Haro",
+"z": "HC",
+"cat": "bodega",
+"tel": "941306060"
+},
+{
+"n": "R. López de Heredia Viña Tondonia",
+"act": "Bodega de crianza",
+"dir": "Avda. de Vizcaya 3, Haro",
+"z": "HC",
+"cat": "bodega",
+"tel": "941310244"
+},
+{
+"n": "Ramón Bilbao",
+"act": "Bodega de crianza",
+"dir": "Avda. de Santo Domingo 34, Haro",
+"z": "HD",
+"cat": "bodega",
+"tel": "941310295"
+},
+{
+"n": "Rioja Santiago",
+"act": "Bodega de crianza",
+"dir": "Avda. Costa del Vino s/n, Haro",
+"z": "HC",
+"cat": "bodega",
+"tel": "941311278"
+},
+{
+"n": "Bodegas Roda",
+"act": "Bodega de crianza",
+"dir": "Avda. de Vizcaya 5, Haro",
+"z": "HC",
+"cat": "bodega",
+"tel": "941303001"
+},
+{
+"n": "Bodegas Santalba",
+"act": "Bodega de crianza",
+"dir": "C/ Cuevas 36, Haro",
+"z": "HD",
+"cat": "bodega",
+"tel": "941303477"
+},
+{
+"n": "Bodegas Tihom",
+"act": "Bodega de crianza",
+"dir": "Avda. Costa del Vino 7, Haro",
+"z": "HC",
+"cat": "bodega"
+},
+{
+"n": "Viña Olabarri",
+"act": "Bodega de crianza",
+"dir": "Ctra. de Anguciana s/n, Haro",
+"z": "HD",
+"cat": "bodega",
+"tel": "941310937"
+},
+{
+"n": "Gómez Cruzado",
+"act": "Bodega de crianza",
+"dir": "Avda. de Vizcaya 6, Haro",
+"z": "HC",
+"cat": "bodega",
+"tel": "941312502"
+},
+{
+"n": "Bodega Casa Palacio",
+"act": "Bodega (dirección exacta por confirmar)",
+"dir": "Cenicero",
+"z": "NF",
+"cat": "bodega"
+},
+{
+"n": "Bodegas Cenicero Vitícola",
+"act": "Bodega (dirección exacta por confirmar)",
+"dir": "Cenicero",
+"z": "NF",
+"cat": "bodega"
+},
+{
+"n": "Bodegas Cinisaria",
+"act": "Bodega (dirección exacta por confirmar)",
+"dir": "Cenicero",
+"z": "NF",
+"cat": "bodega"
+},
+{
+"n": "Bodegas Larraz",
+"act": "Bodega (dirección exacta por confirmar)",
+"dir": "Cenicero",
+"z": "NF",
+"cat": "bodega"
+},
+{
+"n": "Bodegas Manuel Pérez Artacho",
+"act": "Bodega (dirección exacta por confirmar)",
+"dir": "Cenicero",
+"z": "NF",
+"cat": "bodega"
+},
+{
+"n": "Bodegas Martínez Laorden",
+"act": "Bodega (dirección exacta por confirmar)",
+"dir": "Cenicero",
+"z": "NF",
+"cat": "bodega"
+},
+{
+"n": "Bodegas Mazuela",
+"act": "Bodega (dirección exacta por confirmar)",
+"dir": "Cenicero",
+"z": "NF",
+"cat": "bodega"
+},
+{
+"n": "Bodegas Sáenz de Santamaría",
+"act": "Bodega (dirección exacta por confirmar)",
+"dir": "Cenicero",
+"z": "NF",
+"cat": "bodega"
+},
+{
+"n": "Bodegas Toloza",
+"act": "Bodega (dirección exacta por confirmar)",
+"dir": "Cenicero",
+"z": "NF",
+"cat": "bodega"
+},
+{
+"n": "Bodegas Velázquez",
+"act": "Bodega (dirección exacta por confirmar)",
+"dir": "Cenicero",
+"z": "NF",
+"cat": "bodega"
+},
+{
+"n": "Bodegas Vergara Verde",
+"act": "Bodega (dirección exacta por confirmar)",
+"dir": "Cenicero",
+"z": "NF",
+"cat": "bodega"
+},
+{
+"n": "Bodegas y Viñedos Tritium",
+"act": "Bodega (dirección exacta por confirmar)",
+"dir": "Cenicero",
+"z": "NF",
+"cat": "bodega"
+}
+],
+"bodegas_haro_fuente": "https://www.haro.org/es/bodegas-industrias/bodegas (25 bodegas)"
+}
