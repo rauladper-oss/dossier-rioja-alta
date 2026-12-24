@@ -1,4 +1,4 @@
-const C = "ra-v1";
+const C = "ra-v2";
 const FILES = ["./", "index.html", "croquis.json", "manifest.json", "icon-192.png", "icon-512.png", "supabase.js", "ls.js", "guia.js", "app.js", "data.js", "viento.js", "mapa.js", "lib/leaflet.js", "lib/leaflet.css"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(C).then(c => c.addAll(FILES.filter(f => f !== "croquis.json"))).then(() => self.skipWaiting())); });
 self.addEventListener("activate", e => { e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x.startsWith("ra-") && x !== C).map(x => caches.delete(x)))).then(() => self.clients.claim())); });
