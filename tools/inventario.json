@@ -95,12 +95,38 @@
 "cat": "metal"
 },
 {
-"n": "Barnices y Pinturas Modernas",
+"n": "Barpimo (Barnices y Pinturas Modernas)",
 "act": "Fabricación pinturas, esmaltes, barnices",
 "dir": "C/ San Fernando 116, Nájera",
 "tel": "941410000",
 "z": "NA",
-"cat": "pinturas"
+"cat": "pinturas",
+"sem": "ROJO",
+"group": "Química · pinturas, barnices y resinas (Seveso)",
+"datos": "Diseño, fabricación y almacenamiento de barnices, pinturas, resinas, tintes y adhesivos; las resinas base del grupo se producen en Nájera. <b>Establecimiento Seveso de nivel inferior</b> (RD 840/2015), notificación de agosto de 2025. Pedir en la visita el Plan de Autoprotección, el punto de encuentro y el responsable de emergencias. SOS Rioja: 941 29 12 58.",
+"matC": "Según su notificación Seveso: líquidos inflamables (categoría P5c) 3.828 t; tóxicos agudos (H2) 15 t; tóxicos para órganos (H3) 41 t; sustancias que se calientan solas o peróxidos (P6b) 2,5 t; peligrosos para el medio acuático 58 t (E1) y 195 t (E2); metanol 30 t; gasóleo 53 t.",
+"mats": [
+"Lacas, barnices y pinturas con disolvente (incluida nitrocelulosa)",
+"Metanol (materia prima del biodiésel)",
+"Isocianatos (MDI/TDI) para fabricar espuma o adhesivos (I)",
+"Polioles y aditivos de poliuretano (I)",
+"Gasóleo de calefacción o de carretillas",
+"Aditivos químicos tóxicos y peligrosos para el medio acuático"
+],
+"pel": [
+"Casi 4.000 t de líquidos inflamables: incendio de charco, BLEVE de envases y bidones proyectados.",
+"Producción de resinas en reactores: reacción descontrolada con el calor; peróxidos orgánicos (2,5 t) que se descomponen solos.",
+"Tóxicos agudos (15 t) y metanol: humo y vapores muy tóxicos.",
+"Aguas de extinción muy contaminantes (más de 250 t de sustancias peligrosas para el medio acuático)."
+],
+"pro": [
+"Avisar a SOS Rioja de que es un establecimiento Seveso; pedir refuerzo de espumógeno AR.",
+"Aproximación con viento a la espalda; zonificar con las distancias de los inflamables y del metanol.",
+"Espuma AR sobre disolventes y metanol (la espuma normal no sirve); agua solo para enfriar reactores, depósitos e IBC.",
+"No entrar en almacenes de disolvente con fuego desarrollado; defensiva sobre naves vecinas.",
+"ERA obligatorio; medir explosividad y toxicidad; confinar a sotavento.",
+"Contener las aguas de extinción: imbornales, pluviales y río Najerilla."
+]
 },
 {
 "n": "Anguiano Poliuretanos",
@@ -196,7 +222,9 @@
 "act": "Tablero contrachapado",
 "dir": "Camino de Berceo s/n, Baños de Río Tobía",
 "z": "ND",
-"cat": "tablero"
+"cat": "tablero",
+"tel": "941375000",
+"datos": "Fábrica de tablero contrachapado de chopo: la fábrica inicial del grupo (1941) y una segunda planta (2008) de tablero de formato gigante. Gran parque de madera en rollo. Ficha tipo: confirmar en la visita."
 },
 {
 "n": "Amando Loza",
@@ -245,9 +273,10 @@
 {
 "n": "Grupo Euroseating",
 "act": "Butacas",
-"dir": "Ezcaray",
+"dir": "Polígono El Ram 11, Ezcaray",
 "z": "NE",
-"cat": "butacas"
+"cat": "butacas",
+"datos": "Fábrica de butacas tapizadas (del orden de 300.000 al año) con planta de inyectado de espuma. Ficha tipo: confirmar en la visita."
 },
 {
 "n": "Prosma (Procesados Industriales en Madera)",
@@ -668,6 +697,35 @@
 "dir": "Pol. Cascajares, Nájera",
 "z": "NB",
 "cat": "metal"
+},
+{
+"n": "Riojana de Grasas (Riograsa)",
+"act": "Transformación de subproductos animales (SANDACH cat. 3): fabricación de grasas",
+"dir": "C/ La Calleja s/n, Baños de Río Tobía",
+"tel": "941374187",
+"z": "ND",
+"cat": "alimentaria",
+"sem": "ROJO",
+"group": "Grasas animales · depósito de GLP (Seveso)",
+"datos": "Transformación de subproductos animales no destinados a consumo humano (categoría 3), CNAE 10.44. <b>Establecimiento Seveso de nivel inferior</b> por el GLP almacenado; notificación de mayo de 2025. Pedir en la visita el Plan de Autoprotección y la ubicación de depósitos y válvulas de corte. SOS Rioja: 941 29 12 58.",
+"matC": "Según su notificación Seveso: propano (GLP) 198 t; gasóleo A 15.000 L; gasóleo B 41.000 L.",
+"mats": [
+"Depósito fijo de GLP (propano)",
+"Gasóleo de calefacción o de carretillas",
+"Calderas, autoclaves y vapor",
+"Aceite de fritura y precocinado <i>(inferencia)</i>"
+],
+"pel": [
+"198 t de propano: fuga con nube inflamable y riesgo de BLEVE si el fuego alcanza el depósito.",
+"Grasas y sebos fundidos a alta temperatura: fuego de grasa que se reaviva y rebosa.",
+"Calderas y autoclaves con vapor a presión."
+],
+"pro": [
+"Avisar a SOS Rioja de que es un establecimiento Seveso.",
+"Localizar el depósito de GLP antes de entrar; si la llama le alcanza, retirada y aislamiento a 1.600 m.",
+"Enfriar el depósito con monitores desatendidos; cortar gas en origen.",
+"Grasa ardiendo: espuma o agua pulverizada, nunca chorro directo; contener derrames."
+]
 }
 ],
 "bodegas_haro_fuente": "https://www.haro.org/es/bodegas-industrias/bodegas (25 bodegas)"

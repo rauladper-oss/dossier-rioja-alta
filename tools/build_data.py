@@ -95,7 +95,7 @@ for e in INV["empresas"]:
     i = slug(e["n"]); 
     while i in ids: i += "-2"
     ids.add(i)
-    mats = M(*t["mats"])
+    mats = M(*(e.get("mats") or t["mats"]))
     D.append({"id": i, "name": e["n"], "sem": e.get("sem", t["sem"]), "group": t["group"], "zone": z, "zoneName": ZN[z], "muni": muni,
       "addr": e["dir"], "tel": e.get("tel", "No localizado"),
       "datos": f"{e['act']}. <i>Ficha tipo según la actividad: confirmar en la visita materiales, cantidades, instalaciones y contactos.</i>",
@@ -103,6 +103,9 @@ for e in INV["empresas"]:
       "pel": t["pel"], "pci": "Verificar en la visita: extintores, BIE, hidrantes cercanos, detección, rociadores, sectorización y cortes de suministro.",
       "per": "Pedir responsable de emergencias, horario y teléfono 24 h.", "pro": t["pro"],
       "neigh": "", "hist": "Sin antecedentes encontrados.", "routes": rutas(e["n"], e["dir"], muni), "mat": mats, "prop": []})
+    for k in ("datos", "matC", "matI", "pel", "pro", "pci", "per", "hist", "group", "neigh"):
+        if k in e:
+            D[-1][k] = e[k]
     p = PROP.get(i)
     if p:
         d = D[-1]
@@ -130,6 +133,7 @@ GENV = ["<b>Viento:</b> en Rioja Alta domina el viento del NO y O que baja por e
 out = "// Empresas de Rioja Alta (parques de Nájera y Haro) · generado por tools/build_data.py\n"
 out += "const D = " + json.dumps(D, ensure_ascii=False) + ";\n"
 out += "const ZN = " + json.dumps(ZN, ensure_ascii=False) + ";\n"
+SH["ONU"].update({"Depósito fijo de GLP (propano)": [["1978-dep", "Propano en depósito fijo", "115"]], "Metanol": [["1230", "Metanol", "131"]]})
 for k in ["ONU", "CK", "BANDS", "META", "LOGO"]:
     out += f"const {k} = " + json.dumps(SH[k], ensure_ascii=False) + ";\n"
 out += "const GENV = " + json.dumps(GENV, ensure_ascii=False) + ";\n"
