@@ -16,14 +16,16 @@
    "act": "Plástico flexible (por confirmar)",
    "dir": "C/ Industria 17, Pol. Entrecarreteras, Haro",
    "z": "HA",
-   "cat": "plasticos"
+   "cat": "plasticos",
+   "tel": "941303383"
   },
   {
    "n": "Agroquímicos Arce",
    "act": "Fitosanitarios",
    "dir": "C/ Industria 6, Pol. Entrecarreteras, Haro",
    "z": "HA",
-   "cat": "fitosanitarios"
+   "cat": "fitosanitarios",
+   "tel": "941303733"
   },
   {
    "n": "Agromendoza Fitosanitarios",
@@ -92,7 +94,8 @@
    "act": "Carpintería/ventanas",
    "dir": "C/ Ventilla 77-79, Haro",
    "z": "HD",
-   "cat": "metal"
+   "cat": "metal",
+   "tel": "941361447 (sede Nájera)"
   },
   {
    "n": "Barpimo (Barnices y Pinturas Modernas)",
@@ -137,7 +140,8 @@
    "ll": [
     42.416,
     -2.734
-   ]
+   ],
+   "tel": "941362653"
   },
   {
    "n": "Artesanías Montejo",
@@ -158,7 +162,8 @@
    "act": "Carpintería",
    "dir": "Ctra. Logroño km 22, Pol. Cascajares, Nájera",
    "z": "NB",
-   "cat": "metal"
+   "cat": "metal",
+   "tel": "941362605"
   },
   {
    "n": "Muebles Núñez",
@@ -263,14 +268,16 @@
    "act": "Embutidos",
    "dir": "Baños de Río Tobía",
    "z": "ND",
-   "cat": "alimentaria"
+   "cat": "alimentaria",
+   "tel": "941374050"
   },
   {
    "n": "Mantas Ezcaray (Hijos de Cecilio Valgañón)",
    "act": "Textil",
    "dir": "Ezcaray",
    "z": "NE",
-   "cat": "textil"
+   "cat": "textil",
+   "tel": "941354034"
   },
   {
    "n": "García Hermanos",
@@ -284,7 +291,8 @@
    "dir": "Polígono El Ram 11, Ezcaray",
    "z": "NE",
    "cat": "butacas",
-   "datos": "Fábrica de butacas tapizadas (del orden de 300.000 al año) con planta de inyectado de espuma. Ficha tipo: confirmar en la visita."
+   "datos": "Fábrica de butacas tapizadas (del orden de 300.000 al año) con planta de inyectado de espuma. Ficha tipo: confirmar en la visita.",
+   "tel": "941427218"
   },
   {
    "n": "Prosma (Procesados Industriales en Madera)",
@@ -312,7 +320,8 @@
    "act": "Tableros",
    "dir": "Casalarreina",
    "z": "HE",
-   "cat": "tablero"
+   "cat": "tablero",
+   "tel": "941324135"
   },
   {
    "n": "Embutidos Briones",
@@ -510,7 +519,8 @@
    "act": "Bodega de crianza",
    "dir": "Avda. Costa del Vino 7, Haro",
    "z": "HC",
-   "cat": "bodega"
+   "cat": "bodega",
+   "tel": "697363157"
   },
   {
    "n": "Viña Olabarri",
@@ -582,7 +592,8 @@
    "act": "Bodega (dirección exacta por confirmar)",
    "dir": "Cenicero",
    "z": "NF",
-   "cat": "bodega"
+   "cat": "bodega",
+   "tel": "941454008"
   },
   {
    "n": "Bodegas Toloza",
@@ -610,7 +621,8 @@
    "act": "Bodega (dirección exacta por confirmar)",
    "dir": "Cenicero",
    "z": "NF",
-   "cat": "bodega"
+   "cat": "bodega",
+   "tel": "627410801"
   },
   {
    "n": "Bodegas Vivanco",
@@ -640,7 +652,8 @@
    "act": "Bodega",
    "dir": "Avda. de La Rioja 40, San Asensio",
    "z": "NF",
-   "cat": "bodega"
+   "cat": "bodega",
+   "tel": "941457152"
   },
   {
    "n": "Bodegas Afersa",
@@ -661,7 +674,8 @@
    "act": "Bodega",
    "dir": "San Asensio",
    "z": "NF",
-   "cat": "bodega"
+   "cat": "bodega",
+   "tel": "941457444"
   },
   {
    "n": "Heredad Pangua Sodupe",
@@ -675,7 +689,8 @@
    "act": "Bodega",
    "dir": "San Asensio",
    "z": "NF",
-   "cat": "bodega"
+   "cat": "bodega",
+   "tel": "941457327"
   },
   {
    "n": "Bodegas Zárate",
@@ -697,7 +712,8 @@
    "act": "Fábrica de queso con cavas de curado (nave anexa de 2.000 m²)",
    "dir": "Pol. Fuenteciega, Haro",
    "z": "HB",
-   "cat": "alimentaria"
+   "cat": "alimentaria",
+   "tel": "941310940"
   },
   {
    "n": "Talleres Azofra Mecanizados",
