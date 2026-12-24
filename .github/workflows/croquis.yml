@@ -8,6 +8,9 @@ on:
       - tools/ra_redo.txt
       - .github/workflows/croquis.yml
   workflow_dispatch:
+concurrency:
+  group: croquis
+  cancel-in-progress: true
 permissions:
   contents: write
 jobs:
