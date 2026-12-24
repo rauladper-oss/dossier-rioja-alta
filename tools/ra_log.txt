@@ -1,5 +1,3 @@
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCallejero.asmx/Consulta_DNPLOC
-callejero sin resultado Anguiano Poliuretanos: CL Ctra. Logroño km 23
 ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_RCCOOR
 ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_RCCOOR
 ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_RCCOOR
@@ -13,11 +11,18 @@ ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection wit
 ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_RCCOOR_Distancia
 ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_RCCOOR_Distancia
 ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsCP.aspx
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsCP.aspx
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsCP.aspx
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsCP.aspx
 ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsBU.aspx
 ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsBU.aspx
 ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsBU.aspx
 ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsBU.aspx
 ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsBU.aspx
+ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsBU.aspx
+wfsBU BU.Building sin geometría: 
+ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsBU.aspx
+ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsBU.aspx
+ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsBU.aspx
+ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsBU.aspx
+ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsBU.aspx
+ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsBU.aspx
+wfsBU bu:Building sin geometría: 
+XML BU no element found: line 1, column 0 
