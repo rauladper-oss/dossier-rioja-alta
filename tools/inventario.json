@@ -287,7 +287,7 @@
 {
 "n": "Marqués de Cáceres (Unión Vitivinícola)",
 "act": "Bodega",
-"dir": "Ctra. Logroño s/n, Cenicero",
+"dir": "Ctra. de Logroño s/n, Cenicero",
 "tel": "941454000",
 "z": "NF",
 "cat": "bodega"
@@ -295,9 +295,10 @@
 {
 "n": "Bodegas Riojanas",
 "act": "Bodega",
-"dir": "Cenicero",
+"dir": "Avda. Don Ricardo Ruiz de Azcárraga 1, Cenicero",
 "z": "NF",
-"cat": "bodega"
+"cat": "bodega",
+"tel": "941454050"
 },
 {
 "n": "Alberto Gutiérrez Andrés",
@@ -571,6 +572,78 @@
 "n": "Bodegas y Viñedos Tritium",
 "act": "Bodega (dirección exacta por confirmar)",
 "dir": "Cenicero",
+"z": "NF",
+"cat": "bodega"
+},
+{
+"n": "Bodegas Vivanco",
+"act": "Bodega",
+"dir": "Ctra. N-232 km 442, Briones",
+"z": "HE",
+"cat": "bodega",
+"tel": "941322332"
+},
+{
+"n": "Bodega Cooperativa Vinícola Davalillo (Señorío de la Estrella)",
+"act": "Bodega",
+"dir": "Avda. de La Rioja 41, San Asensio",
+"z": "NF",
+"cat": "bodega"
+},
+{
+"n": "Bodega El Arca de Noé",
+"act": "Bodega",
+"dir": "C/ Víctor Cardenal 71, San Asensio",
+"z": "NF",
+"cat": "bodega",
+"tel": "941457231"
+},
+{
+"n": "Bodegas Perica",
+"act": "Bodega",
+"dir": "Avda. de La Rioja 40, San Asensio",
+"z": "NF",
+"cat": "bodega"
+},
+{
+"n": "Bodegas Afersa",
+"act": "Bodega",
+"dir": "Ctra. N-232, San Asensio",
+"z": "NF",
+"cat": "bodega"
+},
+{
+"n": "S.C. Agraria San Cebrín",
+"act": "Bodega",
+"dir": "San Asensio",
+"z": "NF",
+"cat": "bodega"
+},
+{
+"n": "Bodegas Lecea",
+"act": "Bodega",
+"dir": "San Asensio",
+"z": "NF",
+"cat": "bodega"
+},
+{
+"n": "Heredad Pangua Sodupe",
+"act": "Bodega",
+"dir": "San Asensio",
+"z": "NF",
+"cat": "bodega"
+},
+{
+"n": "Bodegas López Maestu",
+"act": "Bodega",
+"dir": "San Asensio",
+"z": "NF",
+"cat": "bodega"
+},
+{
+"n": "Bodegas Zárate",
+"act": "Bodega",
+"dir": "San Asensio",
 "z": "NF",
 "cat": "bodega"
 }
