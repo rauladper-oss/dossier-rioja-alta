@@ -1,732 +1,736 @@
 {
-"parques": {
-"haro": "C/ Travesía de Comercio 2, Pol. Entrecarreteras, Haro",
-"najera": "Ctra. Huércanos s/n, Nájera"
-},
-"empresas": [
-{
-"n": "Arplas",
-"act": "Plásticos, resinas y caucho",
-"dir": "C/ Agricultura 9, Pol. Entrecarreteras, Haro",
-"z": "HA",
-"cat": "plasticos"
-},
-{
-"n": "Igar Flex",
-"act": "Plástico flexible (por confirmar)",
-"dir": "C/ Industria 17, Pol. Entrecarreteras, Haro",
-"z": "HA",
-"cat": "plasticos"
-},
-{
-"n": "Agroquímicos Arce",
-"act": "Fitosanitarios",
-"dir": "C/ Industria 6, Pol. Entrecarreteras, Haro",
-"z": "HA",
-"cat": "fitosanitarios"
-},
-{
-"n": "Agromendoza Fitosanitarios",
-"act": "Fitosanitarios",
-"dir": "C/ Industria 26, Pol. Entrecarreteras, Haro",
-"tel": "941310630",
-"z": "HA",
-"cat": "fitosanitarios"
-},
-{
-"n": "Dolmar Productos Enológicos",
-"act": "Productos enológicos",
-"dir": "C/ Industria 22, Pol. Entrecarreteras, Haro",
-"tel": "941303730",
-"z": "HA",
-"cat": "enologicos"
-},
-{
-"n": "Gon-Cruz",
-"act": "Biocidas (ROESB)",
-"dir": "C/ Abedules 130, Pol. Fuenteciega, Haro",
-"tel": "941310727",
-"z": "HB",
-"cat": "enologicos"
-},
-{
-"n": "Vinagrerías de Haro",
-"act": "Vinagres y alcoholes",
-"dir": "C/ La Ventilla 42, Haro",
-"tel": "941303552",
-"z": "HB",
-"cat": "alcohol"
-},
-{
-"n": "Recirsa",
-"act": "Gestor residuos no peligrosos",
-"dir": "Pol. Fuente Ciega 1, Haro",
-"tel": "941311083",
-"z": "HB",
-"cat": "residuos"
-},
-{
-"n": "Valoriza Servicios Medioambientales",
-"act": "Servicios medioambientales",
-"dir": "C/ Los Álamos 61, Pol. Fuenteciega, Haro",
-"tel": "941305151",
-"z": "HB",
-"cat": "residuos"
-},
-{
-"n": "Carpintería Sada",
-"act": "Carpintería madera",
-"dir": "C/ Robles 52-53, Pol. Fuente Ciega, Haro",
-"z": "HB",
-"cat": "madera"
-},
-{
-"n": "PV Gómez",
-"act": "Carpintería",
-"dir": "C/ Los Fresnos 105-106, Pol. Fuente Ciega, Haro",
-"z": "HB",
-"cat": "madera"
-},
-{
-"n": "Vintersa",
-"act": "Carpintería/ventanas",
-"dir": "C/ Ventilla 77-79, Haro",
-"z": "HD",
-"cat": "metal"
-},
-{
-"n": "Barpimo (Barnices y Pinturas Modernas)",
-"act": "Fabricación pinturas, esmaltes, barnices",
-"dir": "C/ San Fernando 116, Nájera",
-"tel": "941410000",
-"z": "NA",
-"cat": "pinturas",
-"sem": "ROJO",
-"group": "Química · pinturas, barnices y resinas (Seveso)",
-"datos": "Diseño, fabricación y almacenamiento de barnices, pinturas, resinas, tintes y adhesivos; las resinas base del grupo se producen en Nájera. <b>Establecimiento Seveso de nivel inferior</b> (RD 840/2015), notificación de agosto de 2025. Pedir en la visita el Plan de Autoprotección, el punto de encuentro y el responsable de emergencias. SOS Rioja: 941 29 12 58.",
-"matC": "Según su notificación Seveso: líquidos inflamables (categoría P5c) 3.828 t; tóxicos agudos (H2) 15 t; tóxicos para órganos (H3) 41 t; sustancias que se calientan solas o peróxidos (P6b) 2,5 t; peligrosos para el medio acuático 58 t (E1) y 195 t (E2); metanol 30 t; gasóleo 53 t.",
-"mats": [
-"Lacas, barnices y pinturas con disolvente (incluida nitrocelulosa)",
-"Metanol (materia prima del biodiésel)",
-"Isocianatos (MDI/TDI) para fabricar espuma o adhesivos (I)",
-"Polioles y aditivos de poliuretano (I)",
-"Gasóleo de calefacción o de carretillas",
-"Aditivos químicos tóxicos y peligrosos para el medio acuático"
-],
-"pel": [
-"Casi 4.000 t de líquidos inflamables: incendio de charco, BLEVE de envases y bidones proyectados.",
-"Producción de resinas en reactores: reacción descontrolada con el calor; peróxidos orgánicos (2,5 t) que se descomponen solos.",
-"Tóxicos agudos (15 t) y metanol: humo y vapores muy tóxicos.",
-"Aguas de extinción muy contaminantes (más de 250 t de sustancias peligrosas para el medio acuático)."
-],
-"pro": [
-"Avisar a SOS Rioja de que es un establecimiento Seveso; pedir refuerzo de espumógeno AR.",
-"Aproximación con viento a la espalda; zonificar con las distancias de los inflamables y del metanol.",
-"Espuma AR sobre disolventes y metanol (la espuma normal no sirve); agua solo para enfriar reactores, depósitos e IBC.",
-"No entrar en almacenes de disolvente con fuego desarrollado; defensiva sobre naves vecinas.",
-"ERA obligatorio; medir explosividad y toxicidad; confinar a sotavento.",
-"Contener las aguas de extinción: imbornales, pluviales y río Najerilla."
-]
-},
-{
-"n": "Anguiano Poliuretanos",
-"act": "Poliuretano",
-"dir": "Ctra. Logroño km 23,9, Nájera",
-"z": "NB",
-"cat": "poliuretano"
-},
-{
-"n": "Artesanías Montejo",
-"act": "Poliéster",
-"dir": "Pol. Cascajares s/n, Nájera",
-"z": "NB",
-"cat": "plasticos"
-},
-{
-"n": "Alna",
-"act": "Carpintería poliuretano",
-"dir": "C/ San Fernando 128 pab. 3, Nájera",
-"z": "NA",
-"cat": "madera"
-},
-{
-"n": "Alufel",
-"act": "Carpintería",
-"dir": "Ctra. Logroño km 22, Pol. Cascajares, Nájera",
-"z": "NB",
-"cat": "metal"
-},
-{
-"n": "Muebles Núñez",
-"act": "Fabricación muebles",
-"dir": "Ctra. N-120, Nájera",
-"tel": "941363997",
-"z": "NB",
-"cat": "madera"
-},
-{
-"n": "Jesús Magaña",
-"act": "Muebles",
-"dir": "C/ San Fernando 104, Nájera",
-"tel": "941362258",
-"z": "NA",
-"cat": "madera"
-},
-{
-"n": "Mesinor",
-"act": "(por confirmar)",
-"dir": "C/ de la Finca B16, Pol. San Lázaro, Santo Domingo",
-"tel": "941340043",
-"z": "NC"
-},
-{
-"n": "Productos y Materiales de Exportación",
-"act": "Cintas textiles",
-"dir": "Pol. San Lázaro, Santo Domingo",
-"z": "NC",
-"cat": "textil"
-},
-{
-"n": "Maderas La Calzada",
-"act": "Madera",
-"dir": "C/ Margubete 23, Santo Domingo",
-"z": "NC",
-"cat": "madera"
-},
-{
-"n": "Agroindustrial San Lázaro",
-"act": "Maquinaria agrícola",
-"dir": "C/ del Silo E8, Pol. San Lázaro, Santo Domingo",
-"tel": "941340064",
-"z": "NC",
-"cat": "maquinaria"
-},
-{
-"n": "Aluvyp",
-"act": "Carpintería aluminio y PVC",
-"dir": "C/ del Silo 2, Pol. San Lázaro, Santo Domingo",
-"tel": "941343403",
-"z": "NC",
-"cat": "metal"
-},
-{
-"n": "Rhialtec",
-"act": "Hierros y aluminios",
-"dir": "C/ La Industria 1, Pol. San Lázaro, Santo Domingo",
-"tel": "941342740",
-"z": "NC",
-"cat": "metal"
-},
-{
-"n": "Garnica Plywood",
-"act": "Tablero contrachapado",
-"dir": "Camino de Berceo s/n, Baños de Río Tobía",
-"z": "ND",
-"cat": "tablero",
-"tel": "941375000",
-"datos": "Fábrica de tablero contrachapado de chopo: la fábrica inicial del grupo (1941) y una segunda planta (2008) de tablero de formato gigante. Gran parque de madera en rollo. Ficha tipo: confirmar en la visita."
-},
-{
-"n": "Amando Loza",
-"act": "Embutidos y secadero",
-"dir": "C/ San Juan 32, Baños de Río Tobía",
-"tel": "941374000",
-"z": "ND",
-"cat": "alimentaria"
-},
-{
-"n": "Embutidos Villoslada / Dany",
-"act": "Embutidos",
-"dir": "Calleja del Río s/n, Baños de Río Tobía",
-"tel": "941374398",
-"z": "ND",
-"cat": "alimentaria"
-},
-{
-"n": "Embutidos G. Sobrón",
-"act": "Embutidos",
-"dir": "Travesía Centro 1, Baños de Río Tobía",
-"tel": "941374023",
-"z": "ND",
-"cat": "alimentaria"
-},
-{
-"n": "Hijos de Faustino Ortiz",
-"act": "Embutidos",
-"dir": "Baños de Río Tobía",
-"z": "ND",
-"cat": "alimentaria"
-},
-{
-"n": "Mantas Ezcaray (Hijos de Cecilio Valgañón)",
-"act": "Textil",
-"dir": "Ezcaray",
-"z": "NE",
-"cat": "textil"
-},
-{
-"n": "García Hermanos",
-"act": "(por confirmar)",
-"dir": "Ezcaray",
-"z": "NE"
-},
-{
-"n": "Grupo Euroseating",
-"act": "Butacas",
-"dir": "Polígono El Ram 11, Ezcaray",
-"z": "NE",
-"cat": "butacas",
-"datos": "Fábrica de butacas tapizadas (del orden de 300.000 al año) con planta de inyectado de espuma. Ficha tipo: confirmar en la visita."
-},
-{
-"n": "Prosma (Procesados Industriales en Madera)",
-"act": "Madera",
-"dir": "Tricio",
-"z": "NF",
-"cat": "madera"
-},
-{
-"n": "Conservas y Pimientos Marnal",
-"act": "Conservas",
-"dir": "Tricio",
-"z": "NF",
-"cat": "alimentaria"
-},
-{
-"n": "Cerealistas Riojanos",
-"act": "Cereal/silos",
-"dir": "Tricio",
-"z": "NF",
-"cat": "cereal"
-},
-{
-"n": "Maderas y Tableros del Oja (Madetosa)",
-"act": "Tableros",
-"dir": "Casalarreina",
-"z": "HE",
-"cat": "tablero"
-},
-{
-"n": "Embutidos Briones",
-"act": "Embutidos",
-"dir": "Briones",
-"z": "HE",
-"cat": "alimentaria"
-},
-{
-"n": "Marqués de Cáceres (Unión Vitivinícola)",
-"act": "Bodega",
-"dir": "Ctra. de Logroño s/n, Cenicero",
-"tel": "941454000",
-"z": "NF",
-"cat": "bodega"
-},
-{
-"n": "Bodegas Riojanas",
-"act": "Bodega",
-"dir": "Avda. Don Ricardo Ruiz de Azcárraga 1, Cenicero",
-"z": "NF",
-"cat": "bodega",
-"tel": "941454050"
-},
-{
-"n": "Alberto Gutiérrez Andrés",
-"act": "Bodega de crianza",
-"dir": "Las Cuevas 28, Haro",
-"z": "HD",
-"cat": "bodega",
-"tel": "941310023"
-},
-{
-"n": "Bodegas Bilbaínas",
-"act": "Bodega de crianza",
-"dir": "Barrio de la Estación 3, Haro",
-"z": "HC",
-"cat": "bodega",
-"tel": "941310147"
-},
-{
-"n": "Bodegas Carlos Serres",
-"act": "Bodega de crianza",
-"dir": "Avda. de Santo Domingo 40, Haro",
-"z": "HD",
-"cat": "bodega",
-"tel": "941310279"
-},
-{
-"n": "Bodegas I. Colina Salazar",
-"act": "Bodega de crianza",
-"dir": "Linares Rivas 69, Haro",
-"z": "HD",
-"cat": "bodega",
-"tel": "941311541"
-},
-{
-"n": "Grupo Conde de Haro",
-"act": "Bodega de crianza",
-"dir": "C/ Pardo 7, Haro",
-"z": "HD",
-"cat": "bodega",
-"tel": "941303088"
-},
-{
-"n": "Cooperativa Virgen de la Vega",
-"act": "Bodega de crianza",
-"dir": "Avda. de Santo Domingo s/n, Haro",
-"z": "HD",
-"cat": "bodega",
-"tel": "941310729"
-},
-{
-"n": "CVNE",
-"act": "Bodega de crianza",
-"dir": "Avda. Costa del Vino 21, Haro",
-"z": "HC",
-"cat": "bodega",
-"tel": "941304800"
-},
-{
-"n": "Federico Paternina",
-"act": "Bodega de crianza",
-"dir": "Avda. de Santo Domingo 11, Haro",
-"z": "HD",
-"cat": "bodega",
-"tel": "941310550"
-},
-{
-"n": "Bodegas Fernández Pampliega",
-"act": "Bodega de crianza",
-"dir": "Santo Tomás 15, Haro",
-"z": "HD",
-"cat": "bodega",
-"tel": "941311092"
-},
-{
-"n": "Bodegas Ibaiondo",
-"act": "Bodega de crianza",
-"dir": "Avda. Costa del Vino 7, Haro",
-"z": "HC",
-"cat": "bodega",
-"tel": "941312162"
-},
-{
-"n": "La Rioja Alta S.A.",
-"act": "Bodega de crianza",
-"dir": "Avda. de Vizcaya 8, Haro",
-"z": "HC",
-"cat": "bodega",
-"tel": "941310346"
-},
-{
-"n": "Bodegas Manzanos Haro",
-"act": "Bodega de crianza",
-"dir": "C/ Cuevas 32, Haro",
-"z": "HD",
-"cat": "bodega",
-"tel": "651363673"
-},
-{
-"n": "Marqués de Tomares",
-"act": "Bodega de crianza",
-"dir": "C/ Cuevas 4, Haro",
-"z": "HD",
-"cat": "bodega",
-"tel": "941304033"
-},
-{
-"n": "Bodegas Martínez Lacuesta",
-"act": "Bodega de crianza",
-"dir": "Paraje de Ubieta s/n, Haro",
-"z": "HD",
-"cat": "bodega",
-"tel": "941310050"
-},
-{
-"n": "Miguel Atucha Ordeñana",
-"act": "Bodega de crianza",
-"dir": "C/ Cantarranas s/n, Haro",
-"z": "HD",
-"cat": "bodega",
-"tel": "941312380"
-},
-{
-"n": "Bodegas Muga",
-"act": "Bodega de crianza",
-"dir": "Avda. de Vizcaya 2, Haro",
-"z": "HC",
-"cat": "bodega",
-"tel": "941306060"
-},
-{
-"n": "R. López de Heredia Viña Tondonia",
-"act": "Bodega de crianza",
-"dir": "Avda. de Vizcaya 3, Haro",
-"z": "HC",
-"cat": "bodega",
-"tel": "941310244"
-},
-{
-"n": "Ramón Bilbao",
-"act": "Bodega de crianza",
-"dir": "Avda. de Santo Domingo 34, Haro",
-"z": "HD",
-"cat": "bodega",
-"tel": "941310295"
-},
-{
-"n": "Rioja Santiago",
-"act": "Bodega de crianza",
-"dir": "Avda. Costa del Vino s/n, Haro",
-"z": "HC",
-"cat": "bodega",
-"tel": "941311278"
-},
-{
-"n": "Bodegas Roda",
-"act": "Bodega de crianza",
-"dir": "Avda. de Vizcaya 5, Haro",
-"z": "HC",
-"cat": "bodega",
-"tel": "941303001"
-},
-{
-"n": "Bodegas Santalba",
-"act": "Bodega de crianza",
-"dir": "C/ Cuevas 36, Haro",
-"z": "HD",
-"cat": "bodega",
-"tel": "941303477"
-},
-{
-"n": "Bodegas Tihom",
-"act": "Bodega de crianza",
-"dir": "Avda. Costa del Vino 7, Haro",
-"z": "HC",
-"cat": "bodega"
-},
-{
-"n": "Viña Olabarri",
-"act": "Bodega de crianza",
-"dir": "Ctra. de Anguciana s/n, Haro",
-"z": "HD",
-"cat": "bodega",
-"tel": "941310937"
-},
-{
-"n": "Gómez Cruzado",
-"act": "Bodega de crianza",
-"dir": "Avda. de Vizcaya 6, Haro",
-"z": "HC",
-"cat": "bodega",
-"tel": "941312502"
-},
-{
-"n": "Bodega Casa Palacio",
-"act": "Bodega (dirección exacta por confirmar)",
-"dir": "Cenicero",
-"z": "NF",
-"cat": "bodega"
-},
-{
-"n": "Bodegas Cenicero Vitícola",
-"act": "Bodega (dirección exacta por confirmar)",
-"dir": "Cenicero",
-"z": "NF",
-"cat": "bodega"
-},
-{
-"n": "Bodegas Cinisaria",
-"act": "Bodega (dirección exacta por confirmar)",
-"dir": "Cenicero",
-"z": "NF",
-"cat": "bodega"
-},
-{
-"n": "Bodegas Larraz",
-"act": "Bodega (dirección exacta por confirmar)",
-"dir": "Cenicero",
-"z": "NF",
-"cat": "bodega"
-},
-{
-"n": "Bodegas Manuel Pérez Artacho",
-"act": "Bodega (dirección exacta por confirmar)",
-"dir": "Cenicero",
-"z": "NF",
-"cat": "bodega"
-},
-{
-"n": "Bodegas Martínez Laorden",
-"act": "Bodega (dirección exacta por confirmar)",
-"dir": "Cenicero",
-"z": "NF",
-"cat": "bodega"
-},
-{
-"n": "Bodegas Mazuela",
-"act": "Bodega (dirección exacta por confirmar)",
-"dir": "Cenicero",
-"z": "NF",
-"cat": "bodega"
-},
-{
-"n": "Bodegas Sáenz de Santamaría",
-"act": "Bodega (dirección exacta por confirmar)",
-"dir": "Cenicero",
-"z": "NF",
-"cat": "bodega"
-},
-{
-"n": "Bodegas Toloza",
-"act": "Bodega (dirección exacta por confirmar)",
-"dir": "Cenicero",
-"z": "NF",
-"cat": "bodega"
-},
-{
-"n": "Bodegas Velázquez",
-"act": "Bodega (dirección exacta por confirmar)",
-"dir": "Cenicero",
-"z": "NF",
-"cat": "bodega"
-},
-{
-"n": "Bodegas Vergara Verde",
-"act": "Bodega (dirección exacta por confirmar)",
-"dir": "Cenicero",
-"z": "NF",
-"cat": "bodega"
-},
-{
-"n": "Bodegas y Viñedos Tritium",
-"act": "Bodega (dirección exacta por confirmar)",
-"dir": "Cenicero",
-"z": "NF",
-"cat": "bodega"
-},
-{
-"n": "Bodegas Vivanco",
-"act": "Bodega",
-"dir": "Ctra. N-232 km 442, Briones",
-"z": "HE",
-"cat": "bodega",
-"tel": "941322332"
-},
-{
-"n": "Bodega Cooperativa Vinícola Davalillo (Señorío de la Estrella)",
-"act": "Bodega",
-"dir": "Avda. de La Rioja 41, San Asensio",
-"z": "NF",
-"cat": "bodega"
-},
-{
-"n": "Bodega El Arca de Noé",
-"act": "Bodega",
-"dir": "C/ Víctor Cardenal 71, San Asensio",
-"z": "NF",
-"cat": "bodega",
-"tel": "941457231"
-},
-{
-"n": "Bodegas Perica",
-"act": "Bodega",
-"dir": "Avda. de La Rioja 40, San Asensio",
-"z": "NF",
-"cat": "bodega"
-},
-{
-"n": "Bodegas Afersa",
-"act": "Bodega",
-"dir": "Ctra. N-232, San Asensio",
-"z": "NF",
-"cat": "bodega"
-},
-{
-"n": "S.C. Agraria San Cebrín",
-"act": "Bodega",
-"dir": "San Asensio",
-"z": "NF",
-"cat": "bodega"
-},
-{
-"n": "Bodegas Lecea",
-"act": "Bodega",
-"dir": "San Asensio",
-"z": "NF",
-"cat": "bodega"
-},
-{
-"n": "Heredad Pangua Sodupe",
-"act": "Bodega",
-"dir": "San Asensio",
-"z": "NF",
-"cat": "bodega"
-},
-{
-"n": "Bodegas López Maestu",
-"act": "Bodega",
-"dir": "San Asensio",
-"z": "NF",
-"cat": "bodega"
-},
-{
-"n": "Bodegas Zárate",
-"act": "Bodega",
-"dir": "San Asensio",
-"z": "NF",
-"cat": "bodega"
-},
-{
-"n": "Incaltec",
-"act": "Radiadores de aluminio con hornos de fundición. Incendio de cubierta en 2017 en la nave de hornos: se evitó el agua por reacción con el aluminio",
-"dir": "Pol. Fuenteciega, Haro",
-"z": "HB",
-"cat": "metal",
-"sem": "ROJO"
-},
-{
-"n": "Lácteos Martínez",
-"act": "Fábrica de queso con cavas de curado (nave anexa de 2.000 m²)",
-"dir": "Pol. Fuenteciega, Haro",
-"z": "HB",
-"cat": "alimentaria"
-},
-{
-"n": "Talleres Azofra Mecanizados",
-"act": "Mecanizado de piezas de aluminio para trenes",
-"dir": "Pol. Cascajares, Nájera",
-"z": "NB",
-"cat": "metal"
-},
-{
-"n": "Riojana de Grasas (Riograsa)",
-"act": "Transformación de subproductos animales (SANDACH cat. 3): fabricación de grasas",
-"dir": "C/ La Calleja s/n, Baños de Río Tobía",
-"tel": "941374187",
-"z": "ND",
-"cat": "alimentaria",
-"sem": "ROJO",
-"group": "Grasas animales · depósito de GLP (Seveso)",
-"datos": "Transformación de subproductos animales no destinados a consumo humano (categoría 3), CNAE 10.44. <b>Establecimiento Seveso de nivel inferior</b> por el GLP almacenado; notificación de mayo de 2025. Pedir en la visita el Plan de Autoprotección y la ubicación de depósitos y válvulas de corte. SOS Rioja: 941 29 12 58.",
-"matC": "Según su notificación Seveso: propano (GLP) 198 t; gasóleo A 15.000 L; gasóleo B 41.000 L.",
-"mats": [
-"Depósito fijo de GLP (propano)",
-"Gasóleo de calefacción o de carretillas",
-"Calderas, autoclaves y vapor",
-"Aceite de fritura y precocinado <i>(inferencia)</i>"
-],
-"pel": [
-"198 t de propano: fuga con nube inflamable y riesgo de BLEVE si el fuego alcanza el depósito.",
-"Grasas y sebos fundidos a alta temperatura: fuego de grasa que se reaviva y rebosa.",
-"Calderas y autoclaves con vapor a presión."
-],
-"pro": [
-"Avisar a SOS Rioja de que es un establecimiento Seveso.",
-"Localizar el depósito de GLP antes de entrar; si la llama le alcanza, retirada y aislamiento a 1.600 m.",
-"Enfriar el depósito con monitores desatendidos; cortar gas en origen.",
-"Grasa ardiendo: espuma o agua pulverizada, nunca chorro directo; contener derrames."
-]
-}
-],
-"bodegas_haro_fuente": "https://www.haro.org/es/bodegas-industrias/bodegas (25 bodegas)"
+ "parques": {
+  "haro": "C/ Travesía de Comercio 2, Pol. Entrecarreteras, Haro",
+  "najera": "Ctra. Huércanos s/n, Nájera"
+ },
+ "empresas": [
+  {
+   "n": "Arplas",
+   "act": "Plásticos, resinas y caucho",
+   "dir": "C/ Agricultura 9, Pol. Entrecarreteras, Haro",
+   "z": "HA",
+   "cat": "plasticos"
+  },
+  {
+   "n": "Igar Flex",
+   "act": "Plástico flexible (por confirmar)",
+   "dir": "C/ Industria 17, Pol. Entrecarreteras, Haro",
+   "z": "HA",
+   "cat": "plasticos"
+  },
+  {
+   "n": "Agroquímicos Arce",
+   "act": "Fitosanitarios",
+   "dir": "C/ Industria 6, Pol. Entrecarreteras, Haro",
+   "z": "HA",
+   "cat": "fitosanitarios"
+  },
+  {
+   "n": "Agromendoza Fitosanitarios",
+   "act": "Fitosanitarios",
+   "dir": "C/ Industria 26, Pol. Entrecarreteras, Haro",
+   "tel": "941310630",
+   "z": "HA",
+   "cat": "fitosanitarios"
+  },
+  {
+   "n": "Dolmar Productos Enológicos",
+   "act": "Productos enológicos",
+   "dir": "C/ Industria 22, Pol. Entrecarreteras, Haro",
+   "tel": "941303730",
+   "z": "HA",
+   "cat": "enologicos"
+  },
+  {
+   "n": "Gon-Cruz",
+   "act": "Biocidas (ROESB)",
+   "dir": "C/ Abedules 130, Pol. Fuenteciega, Haro",
+   "tel": "941310727",
+   "z": "HB",
+   "cat": "enologicos"
+  },
+  {
+   "n": "Vinagrerías de Haro",
+   "act": "Vinagres y alcoholes",
+   "dir": "C/ La Ventilla 42, Haro",
+   "tel": "941303552",
+   "z": "HB",
+   "cat": "alcohol"
+  },
+  {
+   "n": "Recirsa",
+   "act": "Gestor residuos no peligrosos",
+   "dir": "Pol. Fuente Ciega 1, Haro",
+   "tel": "941311083",
+   "z": "HB",
+   "cat": "residuos"
+  },
+  {
+   "n": "Valoriza Servicios Medioambientales",
+   "act": "Servicios medioambientales",
+   "dir": "C/ Los Álamos 61, Pol. Fuenteciega, Haro",
+   "tel": "941305151",
+   "z": "HB",
+   "cat": "residuos"
+  },
+  {
+   "n": "Carpintería Sada",
+   "act": "Carpintería madera",
+   "dir": "C/ Robles 52-53, Pol. Fuente Ciega, Haro",
+   "z": "HB",
+   "cat": "madera"
+  },
+  {
+   "n": "PV Gómez",
+   "act": "Carpintería",
+   "dir": "C/ Los Fresnos 105-106, Pol. Fuente Ciega, Haro",
+   "z": "HB",
+   "cat": "madera"
+  },
+  {
+   "n": "Vintersa",
+   "act": "Carpintería/ventanas",
+   "dir": "C/ Ventilla 77-79, Haro",
+   "z": "HD",
+   "cat": "metal"
+  },
+  {
+   "n": "Barpimo (Barnices y Pinturas Modernas)",
+   "act": "Fabricación pinturas, esmaltes, barnices",
+   "dir": "C/ San Fernando 116, Nájera",
+   "tel": "941410000",
+   "z": "NA",
+   "cat": "pinturas",
+   "sem": "ROJO",
+   "group": "Química · pinturas, barnices y resinas (Seveso)",
+   "datos": "Diseño, fabricación y almacenamiento de barnices, pinturas, resinas, tintes y adhesivos; las resinas base del grupo se producen en Nájera. <b>Establecimiento Seveso de nivel inferior</b> (RD 840/2015), notificación de agosto de 2025. Pedir en la visita el Plan de Autoprotección, el punto de encuentro y el responsable de emergencias. SOS Rioja: 941 29 12 58.",
+   "matC": "Según su notificación Seveso: líquidos inflamables (categoría P5c) 3.828 t; tóxicos agudos (H2) 15 t; tóxicos para órganos (H3) 41 t; sustancias que se calientan solas o peróxidos (P6b) 2,5 t; peligrosos para el medio acuático 58 t (E1) y 195 t (E2); metanol 30 t; gasóleo 53 t.",
+   "mats": [
+    "Lacas, barnices y pinturas con disolvente (incluida nitrocelulosa)",
+    "Metanol (materia prima del biodiésel)",
+    "Isocianatos (MDI/TDI) para fabricar espuma o adhesivos (I)",
+    "Polioles y aditivos de poliuretano (I)",
+    "Gasóleo de calefacción o de carretillas",
+    "Aditivos químicos tóxicos y peligrosos para el medio acuático"
+   ],
+   "pel": [
+    "Casi 4.000 t de líquidos inflamables: incendio de charco, BLEVE de envases y bidones proyectados.",
+    "Producción de resinas en reactores: reacción descontrolada con el calor; peróxidos orgánicos (2,5 t) que se descomponen solos.",
+    "Tóxicos agudos (15 t) y metanol: humo y vapores muy tóxicos.",
+    "Aguas de extinción muy contaminantes (más de 250 t de sustancias peligrosas para el medio acuático)."
+   ],
+   "pro": [
+    "Avisar a SOS Rioja de que es un establecimiento Seveso; pedir refuerzo de espumógeno AR.",
+    "Aproximación con viento a la espalda; zonificar con las distancias de los inflamables y del metanol.",
+    "Espuma AR sobre disolventes y metanol (la espuma normal no sirve); agua solo para enfriar reactores, depósitos e IBC.",
+    "No entrar en almacenes de disolvente con fuego desarrollado; defensiva sobre naves vecinas.",
+    "ERA obligatorio; medir explosividad y toxicidad; confinar a sotavento.",
+    "Contener las aguas de extinción: imbornales, pluviales y río Najerilla."
+   ]
+  },
+  {
+   "n": "Anguiano Poliuretanos",
+   "act": "Poliuretano",
+   "dir": "Ctra. Logroño km 23,9, Nájera",
+   "z": "NB",
+   "cat": "poliuretano"
+  },
+  {
+   "n": "Artesanías Montejo",
+   "act": "Poliéster",
+   "dir": "Pol. Cascajares s/n, Nájera",
+   "z": "NB",
+   "cat": "plasticos"
+  },
+  {
+   "n": "Alna",
+   "act": "Carpintería poliuretano",
+   "dir": "C/ San Fernando 128 pab. 3, Nájera",
+   "z": "NA",
+   "cat": "madera"
+  },
+  {
+   "n": "Alufel",
+   "act": "Carpintería",
+   "dir": "Ctra. Logroño km 22, Pol. Cascajares, Nájera",
+   "z": "NB",
+   "cat": "metal"
+  },
+  {
+   "n": "Muebles Núñez",
+   "act": "Fabricación muebles",
+   "dir": "Ctra. N-120, Nájera",
+   "tel": "941363997",
+   "z": "NB",
+   "cat": "madera"
+  },
+  {
+   "n": "Jesús Magaña",
+   "act": "Muebles",
+   "dir": "C/ San Fernando 104, Nájera",
+   "tel": "941362258",
+   "z": "NA",
+   "cat": "madera"
+  },
+  {
+   "n": "Mesinor",
+   "act": "(por confirmar)",
+   "dir": "C/ de la Finca B16, Pol. San Lázaro, Santo Domingo",
+   "tel": "941340043",
+   "z": "NC"
+  },
+  {
+   "n": "Productos y Materiales de Exportación",
+   "act": "Cintas textiles",
+   "dir": "Pol. San Lázaro, Santo Domingo",
+   "z": "NC",
+   "cat": "textil"
+  },
+  {
+   "n": "Maderas La Calzada",
+   "act": "Madera",
+   "dir": "C/ Margubete 23, Santo Domingo",
+   "z": "NC",
+   "cat": "madera"
+  },
+  {
+   "n": "Agroindustrial San Lázaro",
+   "act": "Maquinaria agrícola",
+   "dir": "C/ del Silo E8, Pol. San Lázaro, Santo Domingo",
+   "tel": "941340064",
+   "z": "NC",
+   "cat": "maquinaria"
+  },
+  {
+   "n": "Aluvyp",
+   "act": "Carpintería aluminio y PVC",
+   "dir": "C/ del Silo 2, Pol. San Lázaro, Santo Domingo",
+   "tel": "941343403",
+   "z": "NC",
+   "cat": "metal"
+  },
+  {
+   "n": "Rhialtec",
+   "act": "Hierros y aluminios",
+   "dir": "C/ La Industria 1, Pol. San Lázaro, Santo Domingo",
+   "tel": "941342740",
+   "z": "NC",
+   "cat": "metal"
+  },
+  {
+   "n": "Garnica Plywood",
+   "act": "Tablero contrachapado",
+   "dir": "Camino de Berceo s/n, Baños de Río Tobía",
+   "z": "ND",
+   "cat": "tablero",
+   "tel": "941375000",
+   "datos": "Fábrica de tablero contrachapado de chopo: la fábrica inicial del grupo (1941) y una segunda planta (2008) de tablero de formato gigante. Gran parque de madera en rollo. Ficha tipo: confirmar en la visita."
+  },
+  {
+   "n": "Amando Loza",
+   "act": "Embutidos y secadero",
+   "dir": "C/ San Juan 32, Baños de Río Tobía",
+   "tel": "941374000",
+   "z": "ND",
+   "cat": "alimentaria"
+  },
+  {
+   "n": "Embutidos Villoslada / Dany",
+   "act": "Embutidos",
+   "dir": "Calleja del Río s/n, Baños de Río Tobía",
+   "tel": "941374398",
+   "z": "ND",
+   "cat": "alimentaria"
+  },
+  {
+   "n": "Embutidos G. Sobrón",
+   "act": "Embutidos",
+   "dir": "Travesía Centro 1, Baños de Río Tobía",
+   "tel": "941374023",
+   "z": "ND",
+   "cat": "alimentaria"
+  },
+  {
+   "n": "Hijos de Faustino Ortiz",
+   "act": "Embutidos",
+   "dir": "Baños de Río Tobía",
+   "z": "ND",
+   "cat": "alimentaria"
+  },
+  {
+   "n": "Mantas Ezcaray (Hijos de Cecilio Valgañón)",
+   "act": "Textil",
+   "dir": "Ezcaray",
+   "z": "NE",
+   "cat": "textil"
+  },
+  {
+   "n": "García Hermanos",
+   "act": "(por confirmar)",
+   "dir": "Ezcaray",
+   "z": "NE"
+  },
+  {
+   "n": "Grupo Euroseating",
+   "act": "Butacas",
+   "dir": "Polígono El Ram 11, Ezcaray",
+   "z": "NE",
+   "cat": "butacas",
+   "datos": "Fábrica de butacas tapizadas (del orden de 300.000 al año) con planta de inyectado de espuma. Ficha tipo: confirmar en la visita."
+  },
+  {
+   "n": "Prosma (Procesados Industriales en Madera)",
+   "act": "Madera",
+   "dir": "Tricio",
+   "z": "NF",
+   "cat": "madera"
+  },
+  {
+   "n": "Conservas y Pimientos Marnal",
+   "act": "Conservas",
+   "dir": "Tricio",
+   "z": "NF",
+   "cat": "alimentaria"
+  },
+  {
+   "n": "Cerealistas Riojanos",
+   "act": "Cereal/silos",
+   "dir": "Tricio",
+   "z": "NF",
+   "cat": "cereal"
+  },
+  {
+   "n": "Maderas y Tableros del Oja (Madetosa)",
+   "act": "Tableros",
+   "dir": "Casalarreina",
+   "z": "HE",
+   "cat": "tablero"
+  },
+  {
+   "n": "Embutidos Briones",
+   "act": "Embutidos",
+   "dir": "Briones",
+   "z": "HE",
+   "cat": "alimentaria"
+  },
+  {
+   "n": "Marqués de Cáceres (Unión Vitivinícola)",
+   "act": "Bodega",
+   "dir": "Ctra. de Logroño s/n, Cenicero",
+   "tel": "941454000",
+   "z": "NF",
+   "cat": "bodega"
+  },
+  {
+   "n": "Bodegas Riojanas",
+   "act": "Bodega",
+   "dir": "Avda. Don Ricardo Ruiz de Azcárraga 1, Cenicero",
+   "z": "NF",
+   "cat": "bodega",
+   "tel": "941454050"
+  },
+  {
+   "n": "Alberto Gutiérrez Andrés",
+   "act": "Bodega de crianza",
+   "dir": "Las Cuevas 28, Haro",
+   "z": "HD",
+   "cat": "bodega",
+   "tel": "941310023"
+  },
+  {
+   "n": "Bodegas Bilbaínas",
+   "act": "Bodega de crianza",
+   "dir": "Barrio de la Estación 3, Haro",
+   "z": "HC",
+   "cat": "bodega",
+   "tel": "941310147"
+  },
+  {
+   "n": "Bodegas Carlos Serres",
+   "act": "Bodega de crianza",
+   "dir": "Avda. de Santo Domingo 40, Haro",
+   "z": "HD",
+   "cat": "bodega",
+   "tel": "941310279"
+  },
+  {
+   "n": "Bodegas I. Colina Salazar",
+   "act": "Bodega de crianza",
+   "dir": "Linares Rivas 69, Haro",
+   "z": "HD",
+   "cat": "bodega",
+   "tel": "941311541"
+  },
+  {
+   "n": "Grupo Conde de Haro",
+   "act": "Bodega de crianza",
+   "dir": "C/ Pardo 7, Haro",
+   "z": "HD",
+   "cat": "bodega",
+   "tel": "941303088"
+  },
+  {
+   "n": "Cooperativa Virgen de la Vega",
+   "act": "Bodega de crianza",
+   "dir": "Avda. de Santo Domingo s/n, Haro",
+   "z": "HD",
+   "cat": "bodega",
+   "tel": "941310729"
+  },
+  {
+   "n": "CVNE",
+   "act": "Bodega de crianza",
+   "dir": "Avda. Costa del Vino 21, Haro",
+   "z": "HC",
+   "cat": "bodega",
+   "tel": "941304800"
+  },
+  {
+   "n": "Federico Paternina",
+   "act": "Bodega de crianza",
+   "dir": "Avda. de Santo Domingo 11, Haro",
+   "z": "HD",
+   "cat": "bodega",
+   "tel": "941310550"
+  },
+  {
+   "n": "Bodegas Fernández Pampliega",
+   "act": "Bodega de crianza",
+   "dir": "Santo Tomás 15, Haro",
+   "z": "HD",
+   "cat": "bodega",
+   "tel": "941311092"
+  },
+  {
+   "n": "Bodegas Ibaiondo",
+   "act": "Bodega de crianza",
+   "dir": "Avda. Costa del Vino 7, Haro",
+   "z": "HC",
+   "cat": "bodega",
+   "tel": "941312162"
+  },
+  {
+   "n": "La Rioja Alta S.A.",
+   "act": "Bodega de crianza",
+   "dir": "Avda. de Vizcaya 8, Haro",
+   "z": "HC",
+   "cat": "bodega",
+   "tel": "941310346"
+  },
+  {
+   "n": "Bodegas Manzanos Haro",
+   "act": "Bodega de crianza",
+   "dir": "C/ Cuevas 32, Haro",
+   "z": "HD",
+   "cat": "bodega",
+   "tel": "651363673"
+  },
+  {
+   "n": "Marqués de Tomares",
+   "act": "Bodega de crianza",
+   "dir": "C/ Cuevas 4, Haro",
+   "z": "HD",
+   "cat": "bodega",
+   "tel": "941304033"
+  },
+  {
+   "n": "Bodegas Martínez Lacuesta",
+   "act": "Bodega de crianza",
+   "dir": "Paraje de Ubieta s/n, Haro",
+   "z": "HD",
+   "cat": "bodega",
+   "tel": "941310050"
+  },
+  {
+   "n": "Miguel Atucha Ordeñana",
+   "act": "Bodega de crianza",
+   "dir": "C/ Cantarranas s/n, Haro",
+   "z": "HD",
+   "cat": "bodega",
+   "tel": "941312380"
+  },
+  {
+   "n": "Bodegas Muga",
+   "act": "Bodega de crianza",
+   "dir": "Avda. de Vizcaya 2, Haro",
+   "z": "HC",
+   "cat": "bodega",
+   "tel": "941306060"
+  },
+  {
+   "n": "R. López de Heredia Viña Tondonia",
+   "act": "Bodega de crianza",
+   "dir": "Avda. de Vizcaya 3, Haro",
+   "z": "HC",
+   "cat": "bodega",
+   "tel": "941310244"
+  },
+  {
+   "n": "Ramón Bilbao",
+   "act": "Bodega de crianza",
+   "dir": "Avda. de Santo Domingo 34, Haro",
+   "z": "HD",
+   "cat": "bodega",
+   "tel": "941310295"
+  },
+  {
+   "n": "Rioja Santiago",
+   "act": "Bodega de crianza",
+   "dir": "Avda. Costa del Vino s/n, Haro",
+   "z": "HC",
+   "cat": "bodega",
+   "tel": "941311278"
+  },
+  {
+   "n": "Bodegas Roda",
+   "act": "Bodega de crianza",
+   "dir": "Avda. de Vizcaya 5, Haro",
+   "z": "HC",
+   "cat": "bodega",
+   "tel": "941303001"
+  },
+  {
+   "n": "Bodegas Santalba",
+   "act": "Bodega de crianza",
+   "dir": "C/ Cuevas 36, Haro",
+   "z": "HD",
+   "cat": "bodega",
+   "tel": "941303477"
+  },
+  {
+   "n": "Bodegas Tihom",
+   "act": "Bodega de crianza",
+   "dir": "Avda. Costa del Vino 7, Haro",
+   "z": "HC",
+   "cat": "bodega"
+  },
+  {
+   "n": "Viña Olabarri",
+   "act": "Bodega de crianza",
+   "dir": "Ctra. de Anguciana s/n, Haro",
+   "z": "HD",
+   "cat": "bodega",
+   "tel": "941310937"
+  },
+  {
+   "n": "Gómez Cruzado",
+   "act": "Bodega de crianza",
+   "dir": "Avda. de Vizcaya 6, Haro",
+   "z": "HC",
+   "cat": "bodega",
+   "tel": "941312502"
+  },
+  {
+   "n": "Bodega Casa Palacio",
+   "act": "Bodega (dirección exacta por confirmar)",
+   "dir": "Cenicero",
+   "z": "NF",
+   "cat": "bodega"
+  },
+  {
+   "n": "Bodegas Cenicero Vitícola",
+   "act": "Bodega (dirección exacta por confirmar)",
+   "dir": "Cenicero",
+   "z": "NF",
+   "cat": "bodega"
+  },
+  {
+   "n": "Bodegas Cinisaria",
+   "act": "Bodega (dirección exacta por confirmar)",
+   "dir": "Cenicero",
+   "z": "NF",
+   "cat": "bodega"
+  },
+  {
+   "n": "Bodegas Larraz",
+   "act": "Bodega (dirección exacta por confirmar)",
+   "dir": "Cenicero",
+   "z": "NF",
+   "cat": "bodega"
+  },
+  {
+   "n": "Bodegas Manuel Pérez Artacho",
+   "act": "Bodega (dirección exacta por confirmar)",
+   "dir": "Cenicero",
+   "z": "NF",
+   "cat": "bodega"
+  },
+  {
+   "n": "Bodegas Martínez Laorden",
+   "act": "Bodega (dirección exacta por confirmar)",
+   "dir": "Cenicero",
+   "z": "NF",
+   "cat": "bodega"
+  },
+  {
+   "n": "Bodegas Mazuela",
+   "act": "Bodega (dirección exacta por confirmar)",
+   "dir": "Cenicero",
+   "z": "NF",
+   "cat": "bodega"
+  },
+  {
+   "n": "Bodegas Sáenz de Santamaría",
+   "act": "Bodega (dirección exacta por confirmar)",
+   "dir": "Cenicero",
+   "z": "NF",
+   "cat": "bodega"
+  },
+  {
+   "n": "Bodegas Toloza",
+   "act": "Bodega (dirección exacta por confirmar)",
+   "dir": "Cenicero",
+   "z": "NF",
+   "cat": "bodega"
+  },
+  {
+   "n": "Bodegas Velázquez",
+   "act": "Bodega (dirección exacta por confirmar)",
+   "dir": "Cenicero",
+   "z": "NF",
+   "cat": "bodega"
+  },
+  {
+   "n": "Bodegas Vergara Verde",
+   "act": "Bodega (dirección exacta por confirmar)",
+   "dir": "Cenicero",
+   "z": "NF",
+   "cat": "bodega"
+  },
+  {
+   "n": "Bodegas y Viñedos Tritium",
+   "act": "Bodega (dirección exacta por confirmar)",
+   "dir": "Cenicero",
+   "z": "NF",
+   "cat": "bodega"
+  },
+  {
+   "n": "Bodegas Vivanco",
+   "act": "Bodega",
+   "dir": "Ctra. N-232 km 442, Briones",
+   "z": "HE",
+   "cat": "bodega",
+   "tel": "941322332"
+  },
+  {
+   "n": "Bodega Cooperativa Vinícola Davalillo (Señorío de la Estrella)",
+   "act": "Bodega",
+   "dir": "Avda. de La Rioja 41, San Asensio",
+   "z": "NF",
+   "cat": "bodega"
+  },
+  {
+   "n": "Bodega El Arca de Noé",
+   "act": "Bodega",
+   "dir": "C/ Víctor Cardenal 71, San Asensio",
+   "z": "NF",
+   "cat": "bodega",
+   "tel": "941457231"
+  },
+  {
+   "n": "Bodegas Perica",
+   "act": "Bodega",
+   "dir": "Avda. de La Rioja 40, San Asensio",
+   "z": "NF",
+   "cat": "bodega"
+  },
+  {
+   "n": "Bodegas Afersa",
+   "act": "Bodega",
+   "dir": "Ctra. N-232, San Asensio",
+   "z": "NF",
+   "cat": "bodega"
+  },
+  {
+   "n": "S.C. Agraria San Cebrín",
+   "act": "Bodega",
+   "dir": "San Asensio",
+   "z": "NF",
+   "cat": "bodega"
+  },
+  {
+   "n": "Bodegas Lecea",
+   "act": "Bodega",
+   "dir": "San Asensio",
+   "z": "NF",
+   "cat": "bodega"
+  },
+  {
+   "n": "Heredad Pangua Sodupe",
+   "act": "Bodega",
+   "dir": "San Asensio",
+   "z": "NF",
+   "cat": "bodega"
+  },
+  {
+   "n": "Bodegas López Maestu",
+   "act": "Bodega",
+   "dir": "San Asensio",
+   "z": "NF",
+   "cat": "bodega"
+  },
+  {
+   "n": "Bodegas Zárate",
+   "act": "Bodega",
+   "dir": "San Asensio",
+   "z": "NF",
+   "cat": "bodega"
+  },
+  {
+   "n": "Incaltec",
+   "act": "Radiadores de aluminio con hornos de fundición. Incendio de cubierta en 2017 en la nave de hornos: se evitó el agua por reacción con el aluminio",
+   "dir": "Pol. Fuenteciega, Haro",
+   "z": "HB",
+   "cat": "metal",
+   "sem": "ROJO"
+  },
+  {
+   "n": "Lácteos Martínez",
+   "act": "Fábrica de queso con cavas de curado (nave anexa de 2.000 m²)",
+   "dir": "Pol. Fuenteciega, Haro",
+   "z": "HB",
+   "cat": "alimentaria"
+  },
+  {
+   "n": "Talleres Azofra Mecanizados",
+   "act": "Mecanizado de piezas de aluminio para trenes",
+   "dir": "Pol. Cascajares, Nájera",
+   "z": "NB",
+   "cat": "metal"
+  },
+  {
+   "n": "Riojana de Grasas (Riograsa)",
+   "act": "Transformación de subproductos animales (SANDACH cat. 3): fabricación de grasas",
+   "dir": "C/ La Calleja s/n, Baños de Río Tobía",
+   "tel": "941374187",
+   "z": "ND",
+   "cat": "alimentaria",
+   "sem": "ROJO",
+   "group": "Grasas animales · depósito de GLP (Seveso)",
+   "datos": "Transformación de subproductos animales no destinados a consumo humano (categoría 3), CNAE 10.44. <b>Establecimiento Seveso de nivel inferior</b> por el GLP almacenado; notificación de mayo de 2025. Pedir en la visita el Plan de Autoprotección y la ubicación de depósitos y válvulas de corte. SOS Rioja: 941 29 12 58.",
+   "matC": "Según su notificación Seveso: propano (GLP) 198 t; gasóleo A 15.000 L; gasóleo B 41.000 L.",
+   "mats": [
+    "Depósito fijo de GLP (propano)",
+    "Gasóleo de calefacción o de carretillas",
+    "Calderas, autoclaves y vapor",
+    "Aceite de fritura y precocinado <i>(inferencia)</i>"
+   ],
+   "pel": [
+    "198 t de propano: fuga con nube inflamable y riesgo de BLEVE si el fuego alcanza el depósito.",
+    "Grasas y sebos fundidos a alta temperatura: fuego de grasa que se reaviva y rebosa.",
+    "Calderas y autoclaves con vapor a presión."
+   ],
+   "pro": [
+    "Avisar a SOS Rioja de que es un establecimiento Seveso.",
+    "Localizar el depósito de GLP antes de entrar; si la llama le alcanza, retirada y aislamiento a 1.600 m.",
+    "Enfriar el depósito con monitores desatendidos; cortar gas en origen.",
+    "Grasa ardiendo: espuma o agua pulverizada, nunca chorro directo; contener derrames."
+   ],
+   "ll": [
+    42.35339,
+    -2.75846
+   ]
+  }
+ ],
+ "bodegas_haro_fuente": "https://www.haro.org/es/bodegas-industrias/bodegas (25 bodegas)"
 }
