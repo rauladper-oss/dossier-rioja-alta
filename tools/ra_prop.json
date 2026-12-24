@@ -1258,5 +1258,19 @@
 "cerca": 23.4,
 "viv": null,
 "parque_m": 8833
+},
+"fiora-bath-collections-antes-anguiano-po": {
+"pc": null,
+"ldt": "",
+"src": "pueblo",
+"lat": 42.4161,
+"lon": -2.7296,
+"parcela": false,
+"pegadas": 0,
+"d10": 0,
+"d25": 0,
+"cerca": null,
+"viv": null,
+"parque_m": 1885
 }
 }
