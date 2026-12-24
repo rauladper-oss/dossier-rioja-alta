@@ -1,4 +1,0 @@
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsBU.aspx
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsBU.aspx
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsBU.aspx
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsBU.aspx
