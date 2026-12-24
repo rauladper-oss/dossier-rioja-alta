@@ -1,49 +1,7 @@
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_RCCOOR
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsCP.aspx
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsCP.aspx
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_RCCOOR
+ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCallejero.asmx/Consulta_DNPLOC
+callejero sin resultado Anguiano Poliuretanos: CL Ctra. Logroño km 23
 ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_RCCOOR
 ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_RCCOOR
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_RCCOOR
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_RCCOOR
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_RCCOOR_Distancia
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_RCCOOR_Distancia
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsCP.aspx
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsCP.aspx
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsCP.aspx
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_RCCOOR
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_RCCOOR_Distancia
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_RCCOOR_Distancia
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_RCCOOR_Distancia
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsCP.aspx
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsCP.aspx
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsCP.aspx
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsCP.aspx
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsCP.aspx
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsCP.aspx
-wfsCP CP.CadastralParcel sin geometría: 
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsBU.aspx
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsBU.aspx
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsBU.aspx
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsBU.aspx
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsBU.aspx
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsBU.aspx
-wfsBU BU.Building sin geometría: 
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsBU.aspx
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_RCCOOR
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_RCCOOR
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_RCCOOR
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_RCCOOR_Distancia
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsBU.aspx
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsBU.aspx
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsBU.aspx
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_RCCOOR
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsCP.aspx
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsBU.aspx
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsBU.aspx
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_RCCOOR
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_RCCOOR
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_RCCOOR_Distancia
 ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_RCCOOR
 ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_RCCOOR
 ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_RCCOOR
@@ -52,38 +10,14 @@ ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection wit
 ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_RCCOOR_Distancia
 ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_RCCOOR_Distancia
 ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_RCCOOR_Distancia
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsCP.aspx
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsCP.aspx
-wfsBU BU.Building sin geometría: <?xml version="1.0" encoding="ISO-8859-1"?>
-<!--Edificios de la D.G. del Catastro.-->
-<gml:FeatureCollection gml:id="ES.SDGC.BU"  xmlns:ad="urn:x-inspire:specification:gmlas:Addresses:3.0" xmlns:bas
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsBU.aspx
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsBU.aspx
-wfsBU bu:Building sin geometría: <?xml version="1.0" encoding="ISO-8859-1"?>
-<!--Edificios de la D.G. del Catastro.-->
-<gml:FeatureCollection gml:id="ES.SDGC.BU"  xmlns:ad="urn:x-inspire:specification:gmlas:Addresses:3.0" xmlns:bas
-XML BU no element found: line 1, column 0 
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_RCCOOR
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_RCCOOR
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_RCCOOR
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_RCCOOR_Distancia
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_RCCOOR
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_RCCOOR
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_RCCOOR
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_RCCOOR
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsBU.aspx
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsBU.aspx
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsBU.aspx
 ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_RCCOOR_Distancia
 ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_RCCOOR_Distancia
 ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsCP.aspx
+ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsCP.aspx
+ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsCP.aspx
+ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsCP.aspx
 ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsBU.aspx
 ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsBU.aspx
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_RCCOOR
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_RCCOOR
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_RCCOOR
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_RCCOOR
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_RCCOOR
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_RCCOOR_Distancia
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_RCCOOR
+ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsBU.aspx
+ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsBU.aspx
 ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsBU.aspx

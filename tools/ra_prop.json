@@ -1248,15 +1248,15 @@
 "riojana-de-grasas-riograsa": {
 "pc": null,
 "ldt": "",
-"src": "pueblo",
-"lat": 42.336,
-"lon": -2.76,
+"src": "marcada",
+"lat": 42.35339,
+"lon": -2.75846,
 "parcela": false,
 "pegadas": 0,
 "d10": 0,
-"d25": 0,
-"cerca": null,
+"d25": 1,
+"cerca": 23.4,
 "viv": null,
-"parque_m": 10636
+"parque_m": 8833
 }
 }
