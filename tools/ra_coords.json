@@ -1,0 +1,462 @@
+{
+"parque_haro": [
+42.5767,
+-2.8467,
+"pueblo"
+],
+"parque_najera": [
+42.4241462,
+-2.7094245,
+"calle"
+],
+"arplas": [
+42.568138,
+-2.840362,
+"calle"
+],
+"igar-flex": [
+42.5696836,
+-2.8394498,
+"calle"
+],
+"agroquimicos-arce": [
+42.5696836,
+-2.8394498,
+"calle"
+],
+"agromendoza-fitosanitarios": [
+42.5696836,
+-2.8394498,
+"calle"
+],
+"dolmar-productos-enologicos": [
+42.5696836,
+-2.8394498,
+"calle"
+],
+"gon-cruz": [
+42.5767,
+-2.8467,
+"pueblo"
+],
+"vinagrerias-de-haro": [
+42.5635285,
+-2.8361815,
+"nombre"
+],
+"recirsa": [
+42.5607042,
+-2.8361034,
+"nombre"
+],
+"valoriza-servicios-medioambientales": [
+42.5638867,
+-2.8367426,
+"calle"
+],
+"carpinteria-sada": [
+42.565365,
+-2.8366155,
+"calle"
+],
+"pv-gomez": [
+42.5767,
+-2.8467,
+"pueblo"
+],
+"vintersa": [
+42.574756,
+-2.8499914,
+"calle"
+],
+"barpimo-barnices-y-pinturas-modernas": [
+42.4162345,
+-2.7213554,
+"nombre"
+],
+"anguiano-poliuretanos": [
+42.4161,
+-2.7296,
+"pueblo"
+],
+"artesanias-montejo": [
+42.416745,
+-2.7336874,
+"calle"
+],
+"alna": [
+42.4161,
+-2.7296,
+"pueblo"
+],
+"alufel": [
+42.4288813,
+-2.7595312,
+"calle"
+],
+"muebles-nunez": [
+42.4135588,
+-2.7086016,
+"calle"
+],
+"jesus-magana": [
+42.4179071,
+-2.7238393,
+"calle"
+],
+"mesinor": [
+42.4367279,
+-2.9428519,
+"calle"
+],
+"productos-y-materiales-de-exportacion": [
+42.4406711,
+-2.9536395,
+"calle"
+],
+"maderas-la-calzada": [
+42.4435094,
+-2.9576814,
+"calle"
+],
+"agroindustrial-san-lazaro": [
+42.4405,
+-2.9535,
+"pueblo"
+],
+"aluvyp": [
+42.4405,
+-2.9535,
+"pueblo"
+],
+"rhialtec": [
+42.4375182,
+-2.94381,
+"calle"
+],
+"garnica-plywood": [
+42.336,
+-2.76,
+"pueblo"
+],
+"amando-loza": [
+42.336,
+-2.76,
+"pueblo"
+],
+"embutidos-villoslada-dany": [
+42.336,
+-2.76,
+"pueblo"
+],
+"embutidos-g-sobron": [
+42.336,
+-2.76,
+"pueblo"
+],
+"hijos-de-faustino-ortiz": [
+42.3413746,
+-2.7599891,
+"calle"
+],
+"mantas-ezcaray-hijos-de-cecilio-valganon": [
+42.3246062,
+-3.0144241,
+"nombre"
+],
+"garcia-hermanos": [
+42.3257844,
+-3.0146438,
+"número"
+],
+"grupo-euroseating": [
+42.3257844,
+-3.0146438,
+"número"
+],
+"prosma-procesados-industriales-en-madera": [
+42.4019281,
+-2.7183425,
+"calle"
+],
+"conservas-y-pimientos-marnal": [
+42.4019281,
+-2.7183425,
+"calle"
+],
+"cerealistas-riojanos": [
+42.4019281,
+-2.7183425,
+"calle"
+],
+"maderas-y-tableros-del-oja-madetosa": [
+42.5479528,
+-2.9110775,
+"calle"
+],
+"embutidos-briones": [
+42.5423408,
+-2.7782986,
+"nombre"
+],
+"marques-de-caceres-union-vitivinicola": [
+42.4798683,
+-2.6334725,
+"nombre"
+],
+"bodegas-riojanas": [
+42.4817707,
+-2.6399841,
+"nombre"
+],
+"alberto-gutierrez-andres": [
+42.5759665,
+-2.8458613,
+"calle"
+],
+"bodegas-bilbainas": [
+42.5839157,
+-2.8512642,
+"nombre"
+],
+"bodegas-carlos-serres": [
+42.5682026,
+-2.8621799,
+"nombre"
+],
+"bodegas-i-colina-salazar": [
+42.5755185,
+-2.8426484,
+"calle"
+],
+"grupo-conde-de-haro": [
+42.5779721,
+-2.8437948,
+"calle"
+],
+"cooperativa-virgen-de-la-vega": [
+42.5767,
+-2.8467,
+"pueblo"
+],
+"cvne": [
+42.5818689,
+-2.8490909,
+"nombre"
+],
+"federico-paternina": [
+42.5691114,
+-2.8573726,
+"nombre"
+],
+"bodegas-fernandez-pampliega": [
+42.5775831,
+-2.8461202,
+"calle"
+],
+"bodegas-ibaiondo": [
+42.5811801,
+-2.8476629,
+"calle"
+],
+"la-rioja-alta-s-a": [
+42.5767,
+-2.8467,
+"pueblo"
+],
+"bodegas-manzanos-haro": [
+42.5759665,
+-2.8458613,
+"calle"
+],
+"marques-de-tomares": [
+42.5759665,
+-2.8458613,
+"calle"
+],
+"bodegas-martinez-lacuesta": [
+42.5767,
+-2.8467,
+"pueblo"
+],
+"miguel-atucha-ordenana": [
+42.5813165,
+-2.8520928,
+"calle"
+],
+"bodegas-muga": [
+42.5829057,
+-2.8472034,
+"nombre"
+],
+"r-lopez-de-heredia-vina-tondonia": [
+42.5767,
+-2.8467,
+"pueblo"
+],
+"ramon-bilbao": [
+42.5695559,
+-2.8625611,
+"nombre"
+],
+"rioja-santiago": [
+42.5794238,
+-2.8510544,
+"nombre"
+],
+"bodegas-roda": [
+42.585784,
+-2.8462791,
+"nombre"
+],
+"bodegas-santalba": [
+42.5759665,
+-2.8458613,
+"calle"
+],
+"bodegas-tihom": [
+42.5805374,
+-2.8503324,
+"nombre"
+],
+"vina-olabarri": [
+42.5737431,
+-2.8798704,
+"nombre"
+],
+"gomez-cruzado": [
+42.5837226,
+-2.847243,
+"nombre"
+],
+"bodega-casa-palacio": [
+42.4813371,
+-2.6420483,
+"calle"
+],
+"bodegas-cenicero-viticola": [
+42.4813371,
+-2.6420483,
+"calle"
+],
+"bodegas-cinisaria": [
+42.4813371,
+-2.6420483,
+"calle"
+],
+"bodegas-larraz": [
+42.4813371,
+-2.6420483,
+"calle"
+],
+"bodegas-manuel-perez-artacho": [
+42.4813371,
+-2.6420483,
+"calle"
+],
+"bodegas-martinez-laorden": [
+42.4813371,
+-2.6420483,
+"calle"
+],
+"bodegas-mazuela": [
+42.4813371,
+-2.6420483,
+"calle"
+],
+"bodegas-saenz-de-santamaria": [
+42.4813371,
+-2.6420483,
+"calle"
+],
+"bodegas-toloza": [
+42.4813371,
+-2.6420483,
+"calle"
+],
+"bodegas-velazquez": [
+42.4813371,
+-2.6420483,
+"calle"
+],
+"bodegas-vergara-verde": [
+42.4813371,
+-2.6420483,
+"calle"
+],
+"bodegas-y-vinedos-tritium": [
+42.4810323,
+-2.646712,
+"nombre"
+],
+"bodegas-vivanco": [
+42.5442,
+-2.785,
+"pueblo"
+],
+"bodega-cooperativa-vinicola-davalillo-se": [
+42.5015745,
+-2.7494009,
+"calle"
+],
+"bodega-el-arca-de-noe": [
+42.4977305,
+-2.7522138,
+"calle"
+],
+"bodegas-perica": [
+42.5111476,
+-2.7363226,
+"nombre"
+],
+"bodegas-afersa": [
+42.496,
+-2.75,
+"pueblo"
+],
+"s-c-agraria-san-cebrin": [
+42.4980158,
+-2.7498569,
+"calle"
+],
+"bodegas-lecea": [
+42.5001081,
+-2.7537297,
+"nombre"
+],
+"heredad-pangua-sodupe": [
+42.4980158,
+-2.7498569,
+"calle"
+],
+"bodegas-lopez-maestu": [
+42.4980158,
+-2.7498569,
+"calle"
+],
+"bodegas-zarate": [
+42.4980158,
+-2.7498569,
+"calle"
+],
+"incaltec": [
+42.567048,
+-2.8367491,
+"nombre"
+],
+"lacteos-martinez": [
+42.5768922,
+-2.8466768,
+"calle"
+],
+"talleres-azofra-mecanizados": [
+42.416745,
+-2.7336874,
+"calle"
+],
+"riojana-de-grasas-riograsa": [
+42.336,
+-2.76,
+"pueblo"
+]
+}
