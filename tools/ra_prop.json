@@ -1260,17 +1260,17 @@
 "parque_m": 8833
 },
 "fiora-bath-collections-antes-anguiano-po": {
-"pc": null,
-"ldt": "",
-"src": "pueblo",
-"lat": 42.4161,
-"lon": -2.7296,
-"parcela": false,
-"pegadas": 0,
-"d10": 0,
-"d25": 0,
-"cerca": null,
-"viv": null,
-"parque_m": 1885
+"pc": "1961318WM2916B",
+"ldt": "PZ ESPAÑA 3(B) NAJERA (LA RIOJA)",
+"src": "marcada",
+"lat": 42.416,
+"lon": -2.734,
+"parcela": true,
+"pegadas": 2,
+"d10": 10,
+"d25": 21,
+"cerca": 0.0,
+"viv": 0,
+"parque_m": 2228
 }
 }

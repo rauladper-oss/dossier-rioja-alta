@@ -1,7 +1,4 @@
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCallejero.asmx/Consulta_DNPLOC
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCallejero.asmx/Consulta_DNPLOC
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCallejero.asmx/Consulta_DNPLOC
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCallejero.asmx/Consulta_DNPLOC
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCallejero.asmx/Consulta_DNPLOC
-ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCallejero.asmx/Consulta_DNPLOC
-callejero sin resultado Fiora Bath Collections (antes Anguiano Poliuretanos): CL Ctra. Logroño km 23
+ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsBU.aspx
+ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsBU.aspx
+ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsBU.aspx
+ERR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) https://ovc.catastro.meh.es/INSPIRE/wfsBU.aspx
