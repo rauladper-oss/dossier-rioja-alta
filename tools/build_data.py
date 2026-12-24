@@ -1,6 +1,12 @@
 """Genera data.js de la app de Rioja Alta a partir de tools/inventario.json y de la biblioteca de materiales."""
 import json, re, unicodedata, urllib.parse as up
-B = "/home/claude/ra-repo/tools/"
+import os
+B = os.path.join(os.path.dirname(os.path.abspath(__file__)), "")
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+try:
+    PROP = json.load(open(B + "ra_prop.json"))
+except Exception:
+    PROP = {}
 INV = json.load(open(B + "inventario.json"))
 MAT = {m[0]: m for m in json.load(open(B + "mat_lib.json"))}
 SH = json.load(open(B + "shared.json"))
@@ -97,6 +103,26 @@ for e in INV["empresas"]:
       "pel": t["pel"], "pci": "Verificar en la visita: extintores, BIE, hidrantes cercanos, detección, rociadores, sectorización y cortes de suministro.",
       "per": "Pedir responsable de emergencias, horario y teléfono 24 h.", "pro": t["pro"],
       "neigh": "", "hist": "Sin antecedentes encontrados.", "routes": rutas(e["n"], e["dir"], muni), "mat": mats, "prop": []})
+    p = PROP.get(i)
+    if p:
+        d = D[-1]
+        if p.get("src") in ("nombre", "número", "calle", "marcada"):
+            d["ll"] = [round(p["lat"], 6), round(p["lon"], 6)]
+        pr = []
+        if p.get("src") == "pueblo":
+            pr.append("<b>Ubicación sin localizar</b>: solo se conoce el pueblo. Marcar la nave en el mapa en la visita.")
+        else:
+            if p.get("src") == "calle":
+                pr.append("<b>Ubicación aproximada</b> (por la calle): confirmar que el croquis es la nave de la empresa.")
+            if p.get("pegadas"):
+                pr.append(f"Naves pegadas (medianera): <b>{p['pegadas']}</b>. Propagación directa por medianera y cubierta: comprobar muro cortafuegos.")
+            elif p.get("cerca") is not None:
+                pr.append(f"Nave exenta: la nave más cercana está a {p['cerca']:.0f} m.")
+            pr.append(f"Edificios a menos de 10 m: {p.get('d10', 0)}; a menos de 25 m: {p.get('d25', 0)}. Por debajo de unos 10 m, el calor radiante puede incendiar fachadas y cubiertas vecinas: cortinas de agua.")
+            if p.get("viv") is not None:
+                pr.append(f"Viviendas más cercanas (Catastro): <b>{p['viv']} m</b>.")
+        pr.append(f"Parque de {PARQ[muni][0]} a {p['parque_m']/1000:.1f} km en línea recta.")
+        d["prop"] = pr
 
 GENV = ["<b>Viento:</b> en Rioja Alta domina el viento del NO y O que baja por el valle del Ebro; los valles del Oja y del Najerilla canalizan el aire en eje N-S, con brisas de montaña por la noche y de valle por el día.",
         "Antes de atacar: comprobar dirección y fuerza del viento (pestaña de viento en directo), poner el primer vehículo a barlovento y proteger primero lo que queda a sotavento.",
@@ -107,5 +133,5 @@ out += "const ZN = " + json.dumps(ZN, ensure_ascii=False) + ";\n"
 for k in ["ONU", "CK", "BANDS", "META", "LOGO"]:
     out += f"const {k} = " + json.dumps(SH[k], ensure_ascii=False) + ";\n"
 out += "const GENV = " + json.dumps(GENV, ensure_ascii=False) + ";\n"
-open("/home/claude/ra-repo/data.js", "w").write(out)
+open(os.path.join(ROOT, "data.js"), "w").write(out)
 print(len(D), "empresas")

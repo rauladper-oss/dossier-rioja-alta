@@ -14,6 +14,7 @@ const tout = (p, ms) => Promise.race([p, new Promise((_, r) => setTimeout(() => 
 
 async function coords(d){
   const c = ls("geo:" + d.id); if (c) return c;
+  if (d.ll) return {lat: d.ll[0], lon: d.ll[1], src: "parcela"};
   try {
     if (!CQ) CQ = await (await fetch("croquis.json")).json();
     const pc = CQ[d.id] && CQ[d.id].pc;
