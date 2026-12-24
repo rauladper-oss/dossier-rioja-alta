@@ -89,20 +89,6 @@ def rutas(n, dirc, muni):
                     "loc": f"https://www.google.com/maps/search/?api=1&query={d}"})
     return out
 
-def lee(f):
-    try: return json.load(open(B + f))
-    except Exception: return {}
-GEO, PROP = lee("ra_coords.json"), lee("ra_prop.json")
-def proptxt(p):
-    if not p or not p.get("ok"): return []
-    v = p.get("vecinas") or []
-    out = []
-    pegadas = [d for d, r in v if d < 1]
-    out.append("Naves pegadas (a menos de 1 m): %d. Propagación directa por medianera y cubierta: comprobar muro cortafuegos." % len(pegadas) if pegadas else "Nave exenta: no hay edificios a menos de 1 m.")
-    out.append(f"Edificios a menos de 10 m: {p.get('n10',0)}; a menos de 25 m: {p.get('n25',0)}. Por debajo de unos 10 m, el calor radiante de una nave envuelta puede incendiar fachadas y cubiertas vecinas: cortinas de agua.")
-    if p.get("parque_m"): out.append(f"El parque queda a {p['parque_m']/1000:.1f} km en línea recta.")
-    if not p.get("parcela"): out.append("<i>Ubicación aproximada (dirección de OpenStreetMap): confirmar la parcela en la visita.</i>")
-    return out
 D, ids = [], set()
 for e in INV["empresas"]:
     t = T.get(e.get("cat"), GEN); z = e["z"]; muni = "haro" if z.startswith("H") else "najera"
@@ -116,8 +102,7 @@ for e in INV["empresas"]:
       "matC": "Por confirmar en la visita.", "matI": ", ".join(m[0] for m in mats) + " <i>(inferencia por actividad)</i>" if mats else "Por confirmar.",
       "pel": t["pel"], "pci": "Verificar en la visita: extintores, BIE, hidrantes cercanos, detección, rociadores, sectorización y cortes de suministro.",
       "per": "Pedir responsable de emergencias, horario y teléfono 24 h.", "pro": t["pro"],
-      "neigh": "", "hist": "Sin antecedentes encontrados.", "routes": rutas(e["n"], e["dir"], muni), "mat": mats, "prop": proptxt(PROP.get(i)),
-      **({"geo": GEO[i][:2]} if i in GEO and GEO[i][2] != "centro del pueblo" else {})})
+      "neigh": "", "hist": "Sin antecedentes encontrados.", "routes": rutas(e["n"], e["dir"], muni), "mat": mats, "prop": []})
     for k in ("datos", "matC", "matI", "pel", "pro", "pci", "per", "hist", "group", "neigh"):
         if k in e:
             D[-1][k] = e[k]

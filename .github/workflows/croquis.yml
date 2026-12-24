@@ -1,14 +1,18 @@
-name: Croquis Catastro Rioja Alta
+name: Croquis Catastro y coordenadas
 on:
   push:
     paths:
       - tools/inventario.json
       - tools/croquis_ra.py
+      - tools/build_data.py
+      - tools/ra_redo.txt
       - .github/workflows/croquis.yml
   workflow_dispatch:
+concurrency:
+  group: croquis
+  cancel-in-progress: true
 permissions:
   contents: write
-concurrency: croquis
 jobs:
   croquis:
     runs-on: ubuntu-latest
@@ -25,6 +29,7 @@ jobs:
         run: |
           git config user.name "rauladper-oss"
           git config user.email "rauladper@users.noreply.github.com"
-          git add croquis.json data.js tools/ra_coords.json tools/ra_prop.json tools/ra_log.txt
+          git add croquis.json data.js tools/ra_prop.json tools/ra_coords.json tools/ra_log.txt
           git diff --cached --quiet || git commit -m "Croquis, coordenadas y naves vecinas (automático)"
-          git pull --rebase -q && git push
+          git pull --rebase -q || true
+          git push
