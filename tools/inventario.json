@@ -133,7 +133,11 @@
    "act": "Platos de ducha y paneles de resina, muebles de baño (antes Anguiano Poliuretanos, fusionada en Fiora)",
    "dir": "Ctra. Logroño km 23,6, Nájera",
    "z": "NB",
-   "cat": "poliuretano"
+   "cat": "poliuretano",
+   "ll": [
+    42.416,
+    -2.734
+   ]
   },
   {
    "n": "Artesanías Montejo",
