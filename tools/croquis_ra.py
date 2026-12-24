@@ -59,8 +59,85 @@ def geocode(e):
     for r in nomi(f"{calle}, La Rioja, España"):
         if cerca(r):
             return float(r["lat"]), float(r["lon"]), ("número" if r.get("class") in ("place", "building") else "calle")
+    for f in (lambda: callejero(e, pk), lambda: overpass(e, pv), lambda: photon(e, pk, pv)):
+        try:
+            r = f()
+        except Exception as ex:
+            LOG.append(f"geo {e['n']}: {ex}"); r = None
+        if r:
+            return r
     if pv:
         return pv[0], pv[1], "pueblo"
+    return None
+
+MUNI_CAT = {"haro": "HARO", "nájera": "NAJERA", "santo domingo": "SANTO DOMINGO DE LA CALZADA", "baños de río tobía": "BAÑOS DE RIO TOBIA",
+            "cenicero": "CENICERO", "ezcaray": "EZCARAY", "tricio": "TRICIO", "casalarreina": "CASALARREINA", "briones": "BRIONES",
+            "anguiano": "ANGUIANO", "alesanco": "ALESANCO", "san asensio": "SAN ASENSIO", "uruñuela": "URUÑUELA", "huércanos": "HUERCANOS"}
+SIGLA = [(r"^(c/|calle)\s*", "CL"), (r"^(avda\.?|avenida)\s*", "AV"), (r"^(travesía|travesia|trav\.?)\s*", "TR"), (r"^(camino|cno\.?)\s*", "CM"), (r"^(plaza|pza\.?)\s*", "PZ")]
+STOP = {"bodegas", "bodega", "embutidos", "sociedad", "limitada", "grupo", "cooperativa", "hijos", "productos", "industrial", "industriales"}
+
+def callejero(e, pk):
+    """Calle y número -> referencia catastral -> centro de la parcela (servicio de callejero del Catastro)."""
+    if not pk or pk not in MUNI_CAT:
+        return None
+    parte = re.split(r",", re.sub(r"\(.*?\)", "", e["dir"]))[0].strip()
+    m = re.match(r"(.+?)\s+(\d+)", parte)
+    if not m:
+        return None
+    calle, num = m.group(1).strip(), m.group(2)
+    sig = "CL"
+    for pat, sg in SIGLA:
+        if re.match(pat, calle, re.I):
+            sig = sg; calle = re.sub(pat, "", calle, flags=re.I); break
+    calle = re.sub(r"^(del|de la|de los|de las|de|la|los|las|el)\s+", "", calle.strip(), flags=re.I)
+    base = "https://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/"
+    t = get(base + "OVCCallejero.asmx/Consulta_DNPLOC", params={"Provincia": "LA RIOJA", "Municipio": MUNI_CAT[pk], "Sigla": sig,
+            "Calle": norm(calle).upper(), "Numero": num, "Bloque": "", "Escalera": "", "Planta": "", "Puerta": ""})
+    a, b = re.search(r"<pc1>(\w+)</pc1>", t), re.search(r"<pc2>(\w+)</pc2>", t)
+    if not (a and b):
+        LOG.append(f"callejero sin resultado {e['n']}: {sig} {calle} {num}"); return None
+    rc = a.group(1) + b.group(1)
+    t2 = get(base + "OVCCoordenadas.asmx/Consulta_CPMRC", params={"Provincia": "", "Municipio": "", "SRS": "EPSG:4326", "RC": rc})
+    x, y = re.search(r"<xcen>(-?[\d.]+)</xcen>", t2), re.search(r"<ycen>(-?[\d.]+)</ycen>", t2)
+    if x and y:
+        return float(y.group(1)), float(x.group(1)), "catastro"
+    return None
+
+def clave(e):
+    pal = [w for w in re.findall(r"[A-Za-zÁÉÍÓÚÑáéíóúñ]{4,}", re.sub(r"\(.*?\)", "", e["n"])) if norm(w) not in STOP]
+    return max(pal, key=len) if pal else None
+
+def overpass(e, pv):
+    k = clave(e)
+    if not k or not pv:
+        return None
+    q = f'[out:json][timeout:25];nwr(around:5000,{pv[0]},{pv[1]})["name"~"{k}",i];out center 5;'
+    t = get("https://overpass-api.de/api/interpreter", params={"data": q})
+    time.sleep(1.5)
+    try:
+        els = json.loads(t).get("elements", []) if t else []
+    except Exception:
+        return None
+    for el in els:
+        c = el.get("center") or el
+        if "lat" in c and el.get("tags", {}).get("highway") is None:
+            return float(c["lat"]), float(c["lon"]), "nombre"
+    return None
+
+def photon(e, pk, pv):
+    if not pv:
+        return None
+    t = get("https://photon.komoot.io/api/", params={"q": f"{re.sub(r'[(].*?[)]', '', e['n'])} {pk}", "lat": pv[0], "lon": pv[1], "limit": 5})
+    time.sleep(1.2)
+    try:
+        fs = json.loads(t).get("features", []) if t else []
+    except Exception:
+        return None
+    for f in fs:
+        lon, lat = f["geometry"]["coordinates"]
+        pr = f.get("properties", {})
+        if abs(lat - pv[0]) < 0.04 and abs(lon - pv[1]) < 0.05 and pr.get("osm_key") not in ("place", "highway", "boundary"):
+            return lat, lon, "nombre"
     return None
 
 def rc_at(lat, lon):
