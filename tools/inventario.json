@@ -646,6 +646,28 @@
 "dir": "San Asensio",
 "z": "NF",
 "cat": "bodega"
+},
+{
+"n": "Incaltec",
+"act": "Radiadores de aluminio con hornos de fundición. Incendio de cubierta en 2017 en la nave de hornos: se evitó el agua por reacción con el aluminio",
+"dir": "Pol. Fuenteciega, Haro",
+"z": "HB",
+"cat": "metal",
+"sem": "ROJO"
+},
+{
+"n": "Lácteos Martínez",
+"act": "Fábrica de queso con cavas de curado (nave anexa de 2.000 m²)",
+"dir": "Pol. Fuenteciega, Haro",
+"z": "HB",
+"cat": "alimentaria"
+},
+{
+"n": "Talleres Azofra Mecanizados",
+"act": "Mecanizado de piezas de aluminio para trenes",
+"dir": "Pol. Cascajares, Nájera",
+"z": "NB",
+"cat": "metal"
 }
 ],
 "bodegas_haro_fuente": "https://www.haro.org/es/bodegas-industrias/bodegas (25 bodegas)"
