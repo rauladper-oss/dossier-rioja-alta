@@ -34,8 +34,8 @@ const svg = (k, c = "currentColor", s = 24, w = 2.2) => `<svg width="${s}" heigh
 
 // ---------- datos ----------
 const ZS = {NA:["San Fernando","La Pedregosa"],NB:["Cascajares","Arenales · N-120"],NC:["San Lázaro","Santo Domingo"],ND:["Valle del Najerilla","Baños · Anguiano"],NE:["Ezcaray","Valle del Oja"],NF:["Cenicero y pueblos","Tricio · Uruñuela · S. Asensio"],
-  HA:["Entrecarreteras","Haro"],HB:["Fuenteciega","Haro II"],HC:["Barrio de la Estación","Bodegas"],HD:["Casco y carreteras","Haro"],HE:["Casalarreina y Briones","Pueblos"]};
-const MUNI = {najera:{n:"Nájera",p:"Parque de Nájera",z:["NA","NB","NC","ND","NE","NF"]},haro:{n:"Haro",p:"Parque de Haro",z:["HA","HB","HC","HD","HE"]}};
+  HA:["Entrecarreteras","Haro"],HB:["Fuenteciega","Haro II"],HC:["Barrio de la Estación","Bodegas"],HD:["Casco y carreteras","Haro"],HE:["Casalarreina y Briones","Ollauri · Castañares"],HF:["La Sonsierra","San Vicente · Ábalos"],HG:["Río Tirón","Cuzcurrita · Tirgo"]};
+const MUNI = {najera:{n:"Nájera",p:"Parque de Nájera",z:["NA","NB","NC","ND","NE","NF"]},haro:{n:"Haro",p:"Parque de Haro",z:["HA","HB","HC","HD","HE","HF","HG"]}};
 const muniDe = d => d.muni || "najera";
 let MU = (() => { try { const v = JSON.parse(LSP.getItem("muni_ra")); return MUNI[v] ? v : "najera"; } catch (e) { return "najera"; } })();
 const genvDe = d => GENV;

@@ -10,3 +10,5 @@ App de visitas de prevención (parques de Nájera y Haro). Datos en `tools/inven
 - `datos.json` y los croquis se generan a partir de `data.js`, `croquis.json` y la app de centros con los guiones de `tools/nueva` (guardados tal como se usaron; las rutas de carpeta hay que ajustarlas). **Si cambian los datos o los croquis, hay que volver a generarlos.**
 - Al publicar cambios, sube el número de versión de `sw.js`.
 - La versión anterior completa está en el historial de git.
+
+- `mas.js` (28 dic 2026): empresas añadidas de los demás pueblos. Sale de `tools/ampliacion/lista.py`; los croquis vienen del Catastro.

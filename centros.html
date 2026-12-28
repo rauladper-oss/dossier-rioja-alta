@@ -248,17 +248,26 @@ HC|I|E.I.P.C. San Pelayo|San Vicente de la Sonsierra|Donantes de Sangre, 6|94133
 HC|P|CRA Entreviñas · San Vicente|San Vicente de la Sonsierra|C/ Del Remedio, s/n|941334150|57
 HC|P|CRA Entreviñas · Briones|Briones||941322201|30
 HC|P|CRA Entreviñas · Ollauri|Ollauri|||18
-HC|P|CRA Entreviñas · Ábalos|Ábalos||941308088|6`;
+HC|P|CRA Entreviñas · Ábalos|Ábalos||941308088|6
+HA|M|Escuela Municipal de Música|Haro|Tenerías, s/n|941312270||Actividad con menores. No sé cuántos caben ni el horario: preguntar.
+HA|M|Conservatorio Elemental de Música|Haro|Virgen de la Vega, 36|941303976||Actividad con menores. No sé cuántos caben ni el horario: preguntar.
+HA|S|Escuela Oficial de Idiomas|Haro|Plaza Manuel Bartolomé Cossío, s/n|941310813||Alumnado adulto, a veces por la tarde. No sé el aforo.
+NE|M|Escuela Municipal de Música|San Asensio|José Iturmendi, 11|609110179||Actividad con menores. No sé cuántos caben ni el horario: preguntar.
+NB|M|Escuela Municipal de Música|Santo Domingo de la Calzada|Plaza de España, 4|941340004||Actividad con menores. No sé cuántos caben ni el horario: preguntar.
+NB|S|Centro de Adultos Rioja Alta|Santo Domingo de la Calzada|Carretera de Gallinero, 3|941340976||Alumnado adulto, a veces por la tarde. No sé el aforo.
+NA|S|Centro de Adultos de Nájera|Nájera|Paseo San Julián, 19|941361258||Alumnado adulto, a veces por la tarde. No sé el aforo.
+NC|M|Albergue juvenil Molino Viejo|Ezcaray|Camino del Molino, s/n|618923906||Duermen grupos de menores: de noche hay que despertarlos y contarlos. No sé las plazas.
+NB|M|Granja Escuela El Encinar|San Torcuato|Granja escuela El Encinar|652625207||Grupos de menores, y pueden dormir allí. Está fuera del pueblo. No sé las plazas.`;
 const TIPO = {I:"Escuela infantil 0-3",P:"Infantil y primaria",M:"Colegio concertado o de varias etapas",S:"Instituto o FP"};
 const slug = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
 const mapsR = (p, dest, nav) => "https://www.google.com/maps/dir/?api=1&origin=" + encodeURIComponent(p.q) + (p.id ? "&origin_place_id=" + p.id : "") + "&destination=" + encodeURIComponent(dest) + "&travelmode=driving" + (nav ? "&dir_action=navigate" : "");
 const D = RAW.trim().split("\n").map(l => {
-  const [zone, t, name, loc, dir, tel, al] = l.split("|"), n = +al, park = ZP[zone], P = PARK[park];
+  const [zone, t, name, loc, dir, tel, al, nota] = l.split("|"), n = +al, park = ZP[zone], P = PARK[park];
   // criterio propio, por edad: 0-3 no salen solos · colegios, evacuación asistida · institutos y FP, autónoma
   const sem = t === "I" ? "ROJO" : t !== "S" ? "ÁMBAR" : "VERDE";
   const other = Object.keys(PARK).find(k => k !== park && PARK[k].z === P.z);
   const dest = [name.replace(/ · .*/, "").replace("E.I.P.C.", "Escuela infantil").replace(" (privado)", ""), dir, loc, "La Rioja"].filter(Boolean).join(", ");
-  return {id:"c-" + slug(name + " " + loc), name, t, sem, n, loc, dir, zone, muni:park, tel, group:TIPO[t],
+  return {id:"c-" + slug(name + " " + loc), name, t, sem, n, nota, loc, dir, zone, muni:park, tel, group:/Música|Ludoteca|Albergue|Granja/.test(name) ? "Actividades con menores" : /Adultos|Idiomas/.test(name) ? "Educación de adultos" : TIPO[t],
     addr:dir ? dir + " · " + loc : loc + " · sin calle en la guía oficial",
     routes:[park, other].map(k => ({label:"desde " + PARK[k].n, nav:mapsR(PARK[k], dest, 1), alt:mapsR(PARK[k], dest, 0)})),
     map:"https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(dest)};
@@ -708,7 +717,7 @@ function vInt(d){
     : d.t === "S" ? ["Sale casi todo el alumnado por su pie, pero en grupo grande y con móvil: llegarán familias antes de que acabes.", "Busca al alumnado con movilidad reducida: suele esperar en un refugio de planta alta.", "Pregunta por laboratorio, talleres y ciclos de FP."]
     : ["Los de 3 a 6 años salen en fila con su maestra. Si se rompe la fila, se esconden: mira bajo mesas, baños y armarios.", "Pregunta por comedor, gimnasio y patio: no están en su aula.", "Busca al alumnado con movilidad reducida o apoyo."];
   app.innerHTML = fhdr(d) + `<div class="pad">
-  <div class="risk ${semCls(d.sem)}"><b>${nf(d.n)} alumnos</b><span>${semx(d)}</span></div>
+  <div class="risk ${semCls(d.sem)}"><b>${d.n ? nf(d.n) + " alumnos" : SEML[d.sem]}</b><span>${semx(d)}</span></div>
   ${c("#0b1f3a", "Al llegar, pregunta", ["¿<b>Falta alguien</b>? ¿Quién y dónde se le vio por última vez?", "¿Está hecho el recuento por aulas? Que te lo dé una sola persona.", "¿Dónde está el fuego o el olor y qué hay ahí?", "¿Queda alguien esperando en planta alta o confinado?", "¿Están cortados gas, electricidad y ventilación?"])}
   ${c("#8a5a00", "Quién hay dentro", quien)}
   ${c("#c62828", "Fuego dentro del edificio", ["Falta alguien o hay gente en planta alta: la búsqueda va primero, con línea protegida.", "Protege la escalera: puertas cerradas y sin humo, es la salida de todos.", "Escala a la fachada de las aulas ocupadas, aunque aún no haga falta.", "No cruces mangueras por la salida de los niños. Entra por otra puerta si la hay.", "Aula ocupada con el pasillo lleno de humo: puerta cerrada, rendija tapada, a la ventana, y se les saca por fuera."])}
