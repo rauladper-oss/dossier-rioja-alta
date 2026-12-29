@@ -200,19 +200,35 @@ def fixorder(pts, cx):
     return pts
 
 
+from concurrent.futures import ThreadPoolExecutor
+T0 = time.time()
+def get(url, **kw):
+    for i in range(3):
+        if time.time() - T0 > 480:
+            return ""
+        try:
+            r = requests.get(url, headers=H, timeout=40, **kw)
+            if r.status_code == 200:
+                return r.text
+            LOG.append(f"HTTP {r.status_code}")
+        except Exception as e:
+            LOG.append(f"ERR {str(e)[:80]}")
+        time.sleep(3)
+    return ""
 OUT = []
-for q in json.load(open("tools/centros_pedir.json")):
+def zona(q):
     cand = []
     for cid, n, ll, fo, num in q["l"]:
-        cx, cy = T.transform(ll[1], ll[0]); bb = (cx-230, cy-200, cx+230, cy+200)
-        B = [(r, fixorder(p, cx), u) for r, p, u in polys(wfs("wfsBU", ["BU.Building", "bu:Building"], bb), "BU")]
+        cx, cy = Transformer.from_crs("EPSG:4326", "EPSG:25830", always_xy=True).transform(ll[1], ll[0]); bb = (cx-230, cy-200, cx+230, cy+200)
+        B = [(r, fixorder(p, cx), u) for r, p, u in polys(wfs("wfsBU", ["BU.Building"], bb), "BU")]
         prox = sorted((Polygon(p).buffer(0).distance(Point(cx, cy)), r, u) for r, p, u in B if len(p) > 3)[:3]
         pub = [x for x in prox if "public" in x[2].lower() and x[0] < 30]
-        cand.append(dict(id=cid, n=n, num=num, fo=fo, c=[cx, cy], prox=prox, rc=pub[0][1] if pub else None, B=[[r, [[round(x-cx, 1), round(cy-y, 1)] for x, y in p], u] for r, p, u in B]))
+        cand.append(dict(id=cid, n=n, num=num, fo=fo, prox=prox, rc=pub[0][1] if pub else None, B=[[r, [[round(x-cx, 1), round(cy-y, 1)] for x, y in p], u] for r, p, u in B]))
         print(q["z"], q["c"], q["s"], n, len(B), prox[:2], flush=True)
-        time.sleep(1)
         if pub: break
     q["l"] = cand; OUT.append(q)
 os.makedirs("salidas", exist_ok=True)
+with ThreadPoolExecutor(3) as ex:
+    list(ex.map(zona, json.load(open("tools/centros_pedir.json"))))
 json.dump(OUT, open("salidas/centros.json", "w"), ensure_ascii=False)
-print(LOG[-10:])
+print(len(OUT), LOG[-10:])
