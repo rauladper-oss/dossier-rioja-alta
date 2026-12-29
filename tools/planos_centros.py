@@ -203,8 +203,8 @@ def fixorder(pts, cx):
 from concurrent.futures import ThreadPoolExecutor
 T0 = time.time()
 def get(url, **kw):
-    for i in range(3):
-        if time.time() - T0 > 480:
+    for i in range(4):
+        if time.time() - T0 > 1500:
             return ""
         try:
             r = requests.get(url, headers=H, timeout=40, **kw)
@@ -213,7 +213,7 @@ def get(url, **kw):
             LOG.append(f"HTTP {r.status_code}")
         except Exception as e:
             LOG.append(f"ERR {str(e)[:80]}")
-        time.sleep(3)
+        time.sleep(6)
     return ""
 OUT = []
 def zona(q):
@@ -225,10 +225,11 @@ def zona(q):
         pub = [x for x in prox if "public" in x[2].lower() and x[0] < 30]
         cand.append(dict(id=cid, n=n, num=num, fo=fo, prox=prox, rc=pub[0][1] if pub else None, B=[[r, [[round(x-cx, 1), round(cy-y, 1)] for x, y in p], u] for r, p, u in B]))
         print(q["z"], q["c"], q["s"], n, len(B), prox[:2], flush=True)
+        time.sleep(3)
         if pub: break
     q["l"] = cand; OUT.append(q)
 os.makedirs("salidas", exist_ok=True)
-with ThreadPoolExecutor(3) as ex:
+with ThreadPoolExecutor(1) as ex:
     list(ex.map(zona, json.load(open("tools/centros_pedir.json"))))
-json.dump(OUT, open("salidas/centros.json", "w"), ensure_ascii=False)
+json.dump(OUT, open("salidas/centros2.json", "w"), ensure_ascii=False)
 print(len(OUT), LOG[-10:])

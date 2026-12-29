@@ -2,53 +2,6 @@
 {
 "z": "alta",
 "c": "col",
-"s": "NA",
-"l": [
-[
-"c-ies-rey-don-garcia-najera",
-"IES Rey Don García",
-[
-42.41875,
--2.724434
-],
-1,
-493
-],
-[
-"c-ies-esteban-manuel-villegas-najera",
-"IES Esteban Manuel Villegas",
-[
-42.419477,
--2.719335
-],
-1,
-417
-],
-[
-"c-ceip-sancho-iii-el-mayor-najera",
-"CEIP Sancho III El Mayor",
-[
-42.419313,
--2.720608
-],
-1,
-336
-],
-[
-"c-nuestra-senora-de-la-piedad-najera",
-"Nuestra Señora de la Piedad",
-[
-42.415297,
--2.73414
-],
-1,
-275
-]
-]
-},
-{
-"z": "alta",
-"c": "col",
 "s": "NB",
 "l": [
 [
@@ -70,167 +23,6 @@
 ],
 1,
 389
-],
-[
-"c-menesiano-santo-domingo-de-la-calzada",
-"Menesiano",
-[
-42.418628,
--2.961328
-],
-1,
-266
-],
-[
-"c-sagrados-corazones-santo-domingo-de-la-calzada",
-"Sagrados Corazones",
-[
-42.441866,
--2.954402
-],
-1,
-211
-]
-]
-},
-{
-"z": "alta",
-"c": "col",
-"s": "NC",
-"l": [
-[
-"c-ceip-san-lorenzo-ezcaray",
-"CEIP San Lorenzo",
-[
-42.326757,
--3.016892
-],
-1,
-117
-],
-[
-"c-seccion-ies-ezcaray-ezcaray",
-"Sección IES Ezcaray",
-[
-42.326757,
--3.016892
-],
-1,
-24
-],
-[
-"c-e-i-p-c-villa-de-ezcaray-ezcaray",
-"E.I.P.C. Villa de Ezcaray",
-[
-42.32701,
--3.015659
-],
-2,
-19
-],
-[
-"c-albergue-juvenil-molino-viejo-ezcaray",
-"Albergue juvenil Molino Viejo",
-[
-42.3263,
--3.0166
-],
-null,
-null
-]
-]
-},
-{
-"z": "alta",
-"c": "col",
-"s": "ND",
-"l": [
-[
-"c-ceip-san-pelayo-banos-de-rio-tobia",
-"CEIP San Pelayo",
-[
-42.331594,
--2.758335
-],
-1,
-121
-],
-[
-"c-seccion-ies-banos-banos-de-rio-tobia",
-"Sección IES Baños",
-[
-42.331594,
--2.758335
-],
-1,
-23
-],
-[
-"c-cra-entrevalles-viniegra-viniegra-de-abajo",
-"CRA Entrevalles · Viniegra",
-[
-42.151997,
--2.889561
-],
-1,
-5
-],
-[
-"c-nuestra-senora-del-pilar-privado-banos-de-rio-tobia",
-"Nuestra Señora del Pilar (privado)",
-[
-42.334763,
--2.760496
-],
-2,
-11
-]
-]
-},
-{
-"z": "alta",
-"c": "col",
-"s": "NE",
-"l": [
-[
-"c-ceip-gregoria-artacho-cenicero",
-"CEIP Gregoria Artacho",
-[
-42.480505,
--2.645422
-],
-1,
-180
-],
-[
-"c-la-salle-la-estrella-san-asensio",
-"La Salle-La Estrella",
-[
-42.516407,
--2.748328
-],
-1,
-119
-],
-[
-"c-cra-entrevinas-san-asensio-san-asensio",
-"CRA Entreviñas · San Asensio",
-[
-42.499699,
--2.750259
-],
-1,
-65
-],
-[
-"c-e-i-p-c-el-trenecito-cenicero",
-"E.I.P.C. El Trenecito",
-[
-42.480908,
--2.645738
-],
-1,
-23
 ]
 ]
 },
@@ -258,167 +50,50 @@ null
 ],
 1,
 34
+]
+]
+},
+{
+"z": "alta",
+"c": "may",
+"s": "NB",
+"l": [
+[
+"m-hospital-del-santo-santo-domingo-de-la-calzada",
+"Hospital del Santo",
+[
+42.4407,
+-2.9536
+],
+null,
+66
 ],
 [
-"c-cra-cuenca-del-najerilla-urunuela-urunuela",
-"CRA Cuenca del Najerilla · Uruñuela",
+"m-centro-de-dia-de-santo-domingo-santo-domingo-de-la-calzada",
+"Centro de día de Santo Domingo",
 [
-42.445873,
--2.707237
+42.440554,
+-2.94725
 ],
 2,
-71
-],
-[
-"c-cra-cuenca-del-najerilla-huercanos-huercanos",
-"CRA Cuenca del Najerilla · Huércanos",
-[
-42.4288,
--2.6945
-],
-null,
-69
+null
 ]
 ]
 },
 {
 "z": "alta",
-"c": "col",
-"s": "HA",
+"c": "may",
+"s": "NE",
 "l": [
 [
-"c-ies-manuel-bartolome-cossio-haro",
-"IES Manuel Bartolomé Cossío",
+"m-nuestra-senora-del-valle-cenicero",
+"Nuestra Señora del Valle",
 [
-42.572294,
--2.850576
+42.481208,
+-2.644965
 ],
 1,
-854
-],
-[
-"c-ceip-nuestra-senora-de-la-vega-haro",
-"CEIP Nuestra Señora de la Vega",
-[
-42.572646,
--2.844296
-],
-1,
-549
-],
-[
-"c-sagrado-corazon-haro",
-"Sagrado Corazón",
-[
-42.573195,
--2.861488
-],
-1,
-503
-],
-[
-"c-ceip-san-felices-de-bilibio-haro",
-"CEIP San Felices de Bilibio",
-[
-42.575688,
--2.85093
-],
-1,
-181
-]
-]
-},
-{
-"z": "alta",
-"c": "col",
-"s": "HB",
-"l": [
-[
-"c-ceip-maria-moliner-casalarreina",
-"CEIP María Moliner",
-[
-42.546445,
--2.910255
-],
-1,
-87
-],
-[
-"c-cra-valle-oja-tiron-castanares-castanares-de-rioja",
-"CRA Valle Oja-Tirón · Castañares",
-[
-42.511672,
--2.929416
-],
-1,
-22
-],
-[
-"c-cra-valle-oja-tiron-cuzcurrita-cuzcurrita-de-rio-tiron",
-"CRA Valle Oja-Tirón · Cuzcurrita",
-[
-42.5405,
--2.9636
-],
-null,
-36
-],
-[
-"c-cra-valle-oja-tiron-anguciana-anguciana",
-"CRA Valle Oja-Tirón · Anguciana",
-[
-42.5753,
--2.9028
-],
-null,
-17
-]
-]
-},
-{
-"z": "alta",
-"c": "col",
-"s": "HC",
-"l": [
-[
-"c-cra-entrevinas-san-vicente-san-vicente-de-la-sonsierra",
-"CRA Entreviñas · San Vicente",
-[
-42.564726,
--2.758624
-],
-1,
-57
-],
-[
-"c-cra-entrevinas-briones-briones",
-"CRA Entreviñas · Briones",
-[
-42.543935,
--2.780272
-],
-1,
-30
-],
-[
-"c-e-i-p-c-san-pelayo-san-vicente-de-la-sonsierra",
-"E.I.P.C. San Pelayo",
-[
-42.564508,
--2.758914
-],
-2,
-19
-],
-[
-"c-cra-entrevinas-ollauri-ollauri",
-"CRA Entreviñas · Ollauri",
-[
-42.5423,
--2.8327
-],
-null,
-18
+74
 ]
 ]
 },
@@ -446,134 +121,6 @@ null
 ],
 2,
 100
-],
-[
-"m-piso-tutelado-san-prudencio-najera",
-"Piso tutelado San Prudencio",
-[
-42.4167,
--2.7337
-],
-null,
-10
-],
-[
-"m-centro-de-dia-de-najera-najera",
-"Centro de día de Nájera",
-[
-42.4208,
--2.733939
-],
-2,
-null
-]
-]
-},
-{
-"z": "alta",
-"c": "may",
-"s": "NB",
-"l": [
-[
-"m-centro-de-dia-de-santo-domingo-santo-domingo-de-la-calzada",
-"Centro de día de Santo Domingo",
-[
-42.440554,
--2.94725
-],
-2,
-null
-],
-[
-"m-centro-de-participacion-activa-santo-domingo-de-la-calzada",
-"Centro de participación activa",
-[
-42.438805,
--2.953532
-],
-2,
-null
-],
-[
-"m-hospital-del-santo-santo-domingo-de-la-calzada",
-"Hospital del Santo",
-[
-42.4407,
--2.9536
-],
-null,
-66
-]
-]
-},
-{
-"z": "alta",
-"c": "may",
-"s": "NC",
-"l": [
-[
-"m-jesus-nazareno-ezcaray",
-"Jesús Nazareno",
-[
-42.324758,
--3.016951
-],
-1,
-38
-],
-[
-"m-centro-de-dia-de-ezcaray-nuevo-ezcaray",
-"Centro de día de Ezcaray (nuevo)",
-[
-42.3258,
--3.0146
-],
-null,
-20
-]
-]
-},
-{
-"z": "alta",
-"c": "may",
-"s": "ND",
-"l": [
-[
-"m-hermanos-sanchez-torres-anguiano",
-"Hermanos Sánchez Torres",
-[
-42.264108,
--2.764404
-],
-2,
-66
-],
-[
-"m-centro-de-dia-de-badaran-badaran",
-"Centro de día de Badarán",
-[
-42.367878,
--2.80935
-],
-2,
-null
-]
-]
-},
-{
-"z": "alta",
-"c": "may",
-"s": "NE",
-"l": [
-[
-"m-nuestra-senora-del-valle-cenicero",
-"Nuestra Señora del Valle",
-[
-42.481208,
--2.644965
-],
-1,
-74
 ]
 ]
 },
@@ -591,53 +138,6 @@ null
 ],
 null,
 30
-]
-]
-},
-{
-"z": "alta",
-"c": "may",
-"s": "HA",
-"l": [
-[
-"m-los-jazmines-haro",
-"Los Jazmines",
-[
-42.56916,
--2.845352
-],
-1,
-140
-],
-[
-"m-hogar-madre-de-dios-haro",
-"Hogar Madre de Dios",
-[
-42.567609,
--2.85659
-],
-2,
-91
-],
-[
-"m-centro-de-dia-de-haro-haro",
-"Centro de día de Haro",
-[
-42.5769,
--2.8467
-],
-null,
-20
-],
-[
-"m-centro-de-participacion-activa-haro",
-"Centro de participación activa",
-[
-42.5769,
--2.8467
-],
-null,
-null
 ]
 ]
 },
@@ -686,49 +186,56 @@ null
 ]
 },
 {
-"z": "baja",
-"c": "col",
-"s": "AA",
+"z": "alta",
+"c": "may",
+"s": "HA",
 "l": [
 [
-"c-ies-celso-diaz-arnedo",
-"IES Celso Díaz",
+"m-los-jazmines-haro",
+"Los Jazmines",
 [
-42.222897,
--2.111576
+42.56916,
+-2.845352
 ],
 1,
-601
+140
 ],
 [
-"c-ies-virgen-de-vico-arnedo",
-"IES Virgen de Vico",
+"m-hogar-madre-de-dios-haro",
+"Hogar Madre de Dios",
 [
-42.222362,
--2.099997
+42.567609,
+-2.85659
 ],
-1,
-477
+2,
+91
+]
+]
+},
+{
+"z": "alta",
+"c": "may",
+"s": "ND",
+"l": [
+[
+"m-hermanos-sanchez-torres-anguiano",
+"Hermanos Sánchez Torres",
+[
+42.264108,
+-2.764404
+],
+2,
+66
 ],
 [
-"c-ceip-la-estacion-arnedo",
-"CEIP La Estación",
+"m-centro-de-dia-de-badaran-badaran",
+"Centro de día de Badarán",
 [
-42.224509,
--2.101756
+42.367878,
+-2.80935
 ],
-1,
-437
-],
-[
-"c-ceip-antonio-delgado-calvete-arnedo",
-"CEIP Antonio Delgado Calvete",
-[
-42.220861,
--2.10268
-],
-1,
-415
+2,
+null
 ]
 ]
 },
@@ -756,345 +263,6 @@ null
 ],
 1,
 16
-],
-[
-"c-cra-alto-cidacos-herce-herce",
-"CRA Alto Cidacos · Herce",
-[
-42.2138,
--2.1656
-],
-null,
-10
-],
-[
-"c-cra-alto-cidacos-prejano-prejano",
-"CRA Alto Cidacos · Préjano",
-[
-42.1866,
--2.1796
-],
-null,
-9
-]
-]
-},
-{
-"z": "baja",
-"c": "col",
-"s": "AC",
-"l": [
-[
-"c-seccion-ies-cervera-cervera-del-rio-alhama",
-"Sección IES Cervera",
-[
-42.00684,
--1.95018
-],
-1,
-122
-],
-[
-"c-cra-alhama-cervera-cervera-del-rio-alhama",
-"CRA Alhama · Cervera",
-[
-42.00684,
--1.95018
-],
-1,
-85
-],
-[
-"c-cra-valle-del-linares-igea-igea",
-"CRA Valle del Linares · Igea",
-[
-42.072661,
--2.012285
-],
-1,
-35
-],
-[
-"c-cra-alhama-aguilar-aguilar-del-rio-alhama",
-"CRA Alhama · Aguilar",
-[
-41.963076,
--1.993901
-],
-1,
-26
-]
-]
-},
-{
-"z": "baja",
-"c": "col",
-"s": "CA",
-"l": [
-[
-"c-ies-valle-del-cidacos-calahorra",
-"IES Valle del Cidacos",
-[
-42.306208,
--1.964106
-],
-1,
-1241
-],
-[
-"c-santa-teresa-calahorra",
-"Santa Teresa",
-[
-42.301763,
--1.964775
-],
-1,
-818
-],
-[
-"c-ies-marco-fabio-quintiliano-calahorra",
-"IES Marco Fabio Quintiliano",
-[
-42.306208,
--1.964106
-],
-1,
-649
-],
-[
-"c-ceip-aurelio-prudencio-calahorra",
-"CEIP Aurelio Prudencio",
-[
-42.310938,
--1.967524
-],
-1,
-400
-]
-]
-},
-{
-"z": "baja",
-"c": "col",
-"s": "CB",
-"l": [
-[
-"c-ies-gonzalo-de-berceo-alfaro",
-"IES Gonzalo de Berceo",
-[
-42.181009,
--1.751549
-],
-1,
-895
-],
-[
-"c-ceip-obispo-ezequiel-moreno-alfaro",
-"CEIP Obispo Ezequiel Moreno",
-[
-42.180408,
--1.752628
-],
-1,
-459
-],
-[
-"c-amor-misericordioso-alfaro",
-"Amor Misericordioso",
-[
-42.178008,
--1.751891
-],
-1,
-411
-],
-[
-"c-la-salle-el-pilar-alfaro",
-"La Salle-El Pilar",
-[
-42.180092,
--1.749881
-],
-1,
-340
-]
-]
-},
-{
-"z": "baja",
-"c": "col",
-"s": "CC",
-"l": [
-[
-"c-ceip-miguel-angel-sainz-aldeanueva-de-ebro",
-"CEIP Miguel Ángel Sáinz",
-[
-42.228483,
--1.88151
-],
-1,
-216
-],
-[
-"c-seccion-ies-aldeanueva-aldeanueva-de-ebro",
-"Sección IES Aldeanueva",
-[
-42.228483,
--1.88151
-],
-1,
-55
-],
-[
-"c-ceip-entresotos-rincon-de-soto",
-"CEIP Entresotos",
-[
-42.235275,
--1.852835
-],
-2,
-319
-],
-[
-"c-seccion-ies-rincon-de-soto-rincon-de-soto",
-"Sección IES Rincón de Soto",
-[
-42.233338,
--1.855586
-],
-2,
-82
-]
-]
-},
-{
-"z": "baja",
-"c": "col",
-"s": "CD",
-"l": [
-[
-"c-ceip-jose-ortega-valderrama-pradejon",
-"CEIP José Ortega Valderrama",
-[
-42.332245,
--2.069668
-],
-1,
-314
-],
-[
-"c-seccion-ies-pradejon-pradejon",
-"Sección IES Pradejón",
-[
-42.332245,
--2.069668
-],
-1,
-92
-],
-[
-"c-e-i-p-c-dino-autol",
-"E.I.P.C. Dino",
-[
-42.216917,
--2.001066
-],
-1,
-38
-],
-[
-"c-ceo-villa-de-autol-autol",
-"CEO Villa de Autol",
-[
-42.217288,
--2.002275
-],
-2,
-721
-]
-]
-},
-{
-"z": "baja",
-"c": "col",
-"s": "CE",
-"l": [
-[
-"c-cra-vista-la-hez-ausejo-ausejo",
-"CRA Vista la Hez · Ausejo",
-[
-42.341605,
--2.165638
-],
-1,
-69
-],
-[
-"c-cra-vista-la-hez-el-villar-el-villar-de-arnedo",
-"CRA Vista la Hez · El Villar",
-[
-42.32165,
--2.098258
-],
-1,
-43
-],
-[
-"c-cra-vista-la-hez-alcanadre-alcanadre",
-"CRA Vista la Hez · Alcanadre",
-[
-42.404806,
--2.117299
-],
-1,
-24
-],
-[
-"c-e-i-p-c-pelusin-ausejo",
-"E.I.P.C. Pelusín",
-[
-42.345782,
--2.169547
-],
-2,
-8
-]
-]
-},
-{
-"z": "baja",
-"c": "may",
-"s": "AA",
-"l": [
-[
-"m-ciudad-de-arnedo-arnedo",
-"Ciudad de Arnedo",
-[
-42.221844,
--2.102632
-],
-1,
-119
-],
-[
-"m-centro-de-dia-de-arnedo-arnedo",
-"Centro de día de Arnedo",
-[
-42.2273,
--2.0996
-],
-null,
-40
-],
-[
-"m-centro-de-participacion-activa-arnedo",
-"Centro de participación activa",
-[
-42.2273,
--2.0996
-],
-null,
-null
 ]
 ]
 },
@@ -1112,6 +280,33 @@ null
 ],
 2,
 39
+]
+]
+},
+{
+"z": "baja",
+"c": "may",
+"s": "CA",
+"l": [
+[
+"m-residencia-de-calahorra-calahorra",
+"Residencia de Calahorra",
+[
+42.309531,
+-1.967739
+],
+2,
+151
+],
+[
+"m-centro-de-participacion-activa-calahorra",
+"Centro de participación activa",
+[
+42.302708,
+-1.97149
+],
+1,
+null
 ]
 ]
 },
@@ -1145,75 +340,8 @@ null
 {
 "z": "baja",
 "c": "may",
-"s": "CA",
-"l": [
-[
-"m-centro-de-participacion-activa-calahorra",
-"Centro de participación activa",
-[
-42.302708,
--1.97149
-],
-1,
-null
-],
-[
-"m-residencia-de-calahorra-calahorra",
-"Residencia de Calahorra",
-[
-42.309531,
--1.967739
-],
-2,
-151
-],
-[
-"m-la-concepcion-calahorra",
-"La Concepción",
-[
-42.312819,
--1.968924
-],
-2,
-142
-],
-[
-"m-residencia-municipal-san-lazaro-calahorra",
-"Residencia municipal San Lázaro",
-[
-42.30274,
--1.977857
-],
-2,
-40
-]
-]
-},
-{
-"z": "baja",
-"c": "may",
 "s": "CB",
 "l": [
-[
-"m-centro-de-dia-de-alfaro-alfaro",
-"Centro de día de Alfaro",
-[
-42.182675,
--1.751702
-],
-2,
-30
-],
-[
-"m-centro-de-dia-la-florida-alzheimer-alfaro",
-"Centro de día La Florida (Alzheimer)",
-[
-42.181742,
--1.745674
-],
-2,
-null
-],
 [
 "m-ntra-sra-del-pilar-y-san-jorge-alfaro",
 "Ntra. Sra. del Pilar y San Jorge",
@@ -1225,14 +353,95 @@ null,
 72
 ],
 [
-"m-centro-de-participacion-activa-alfaro",
-"Centro de participación activa",
+"m-centro-de-dia-de-alfaro-alfaro",
+"Centro de día de Alfaro",
 [
-42.1786,
--1.7492
+42.182675,
+-1.751702
+],
+2,
+30
+]
+]
+},
+{
+"z": "baja",
+"c": "may",
+"s": "CD",
+"l": [
+[
+"m-nuestra-senora-de-yerga-autol",
+"Nuestra Señora de Yerga",
+[
+42.214112,
+-2.004713
+],
+2,
+39
+],
+[
+"m-centro-de-dia-cuenca-del-cidacos-autol",
+"Centro de día Cuenca del Cidacos",
+[
+42.216917,
+-2.001066
+],
+1,
+null
+]
+]
+},
+{
+"z": "baja",
+"c": "may",
+"s": "CE",
+"l": [
+[
+"m-residencia-de-ausejo-ausejo",
+"Residencia de Ausejo",
+[
+42.3437,
+-2.1676
 ],
 null,
 null
+],
+[
+"m-hogar-municipal-de-ocon-pipaona-de-ocon",
+"Hogar municipal de Ocón",
+[
+42.314321,
+-2.221463
+],
+2,
+null
+]
+]
+},
+{
+"z": "baja",
+"c": "col",
+"s": "CE",
+"l": [
+[
+"c-cra-vista-la-hez-ausejo-ausejo",
+"CRA Vista la Hez · Ausejo",
+[
+42.341605,
+-2.165638
+],
+1,
+69
+],
+[
+"c-cra-vista-la-hez-el-villar-el-villar-de-arnedo",
+"CRA Vista la Hez · El Villar",
+[
+42.32165,
+-2.098258
+],
+1,
+43
 ]
 ]
 },
@@ -1260,70 +469,6 @@ null
 ],
 null,
 30
-]
-]
-},
-{
-"z": "baja",
-"c": "may",
-"s": "CD",
-"l": [
-[
-"m-centro-de-dia-cuenca-del-cidacos-autol",
-"Centro de día Cuenca del Cidacos",
-[
-42.216917,
--2.001066
-],
-1,
-null
-],
-[
-"m-centro-de-participacion-activa-autol",
-"Centro de participación activa",
-[
-42.216917,
--2.001066
-],
-1,
-null
-],
-[
-"m-nuestra-senora-de-yerga-autol",
-"Nuestra Señora de Yerga",
-[
-42.214112,
--2.004713
-],
-2,
-39
-]
-]
-},
-{
-"z": "baja",
-"c": "may",
-"s": "CE",
-"l": [
-[
-"m-hogar-municipal-de-ocon-pipaona-de-ocon",
-"Hogar municipal de Ocón",
-[
-42.314321,
--2.221463
-],
-2,
-null
-],
-[
-"m-residencia-de-ausejo-ausejo",
-"Residencia de Ausejo",
-[
-42.3437,
--2.1676
-],
-null,
-null
 ]
 ]
 }
