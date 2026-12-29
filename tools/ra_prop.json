@@ -1260,17 +1260,17 @@
 "parque_m": 8833
 },
 "fiora-bath-collections-antes-anguiano-po": {
-"pc": "1961318WM2916B",
-"ldt": "PZ ESPAÑA 3(B) NAJERA (LA RIOJA)",
+"pc": "4259913WM2945G",
+"ldt": "CR LOGROÑO 35 NAJERA (LA RIOJA)",
 "src": "marcada",
-"lat": 42.416,
-"lon": -2.734,
+"lat": 42.41319,
+"lon": -2.70569,
 "parcela": true,
-"pegadas": 2,
-"d10": 10,
-"d25": 21,
-"cerca": 0.0,
-"viv": 0,
-"parque_m": 2228
+"pegadas": 0,
+"d10": 2,
+"d25": 2,
+"cerca": 8.1,
+"viv": 88,
+"parque_m": 1212
 }
 }
