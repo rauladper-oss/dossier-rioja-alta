@@ -77,8 +77,8 @@ def slug(s):
     s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
     return re.sub(r"[^a-z0-9]+", "-", s).strip("-")[:40]
 
-def rutas(n, dirc, muni):
-    dest = f"{n}, {dirc}"
+def rutas(n, dirc, muni, punto=None):
+    dest = punto or f"{n}, {dirc}"  # punto: coordenadas, si la dirección no lleva a la puerta
     orden = [muni] + [m for m in PARQ if m != muni]
     out = []
     for m in orden:
@@ -102,7 +102,7 @@ for e in INV["empresas"]:
       "matC": "Por confirmar en la visita.", "matI": ", ".join(m[0] for m in mats) + " <i>(inferencia por actividad)</i>" if mats else "Por confirmar.",
       "pel": t["pel"], "pci": "Verificar en la visita: extintores, BIE, hidrantes cercanos, detección, rociadores, sectorización y cortes de suministro.",
       "per": "Pedir responsable de emergencias, horario y teléfono 24 h.", "pro": t["pro"],
-      "neigh": "", "hist": "Sin antecedentes encontrados.", "routes": rutas(e["n"], e["dir"], muni), "mat": mats, "prop": []})
+      "neigh": "", "hist": "Sin antecedentes encontrados.", "routes": rutas(e["n"], e["dir"], muni, e.get("ruta")), "mat": mats, "prop": []})
     for k in ("datos", "matC", "matI", "pel", "pro", "pci", "per", "hist", "group", "neigh"):
         if k in e:
             D[-1][k] = e[k]
