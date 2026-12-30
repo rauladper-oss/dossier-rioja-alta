@@ -35,60 +35,6 @@ null,
 },
 {
 "z": "baja",
-"c": "col",
-"s": "CE",
-"l": [
-[
-"c-cra-vista-la-hez-ausejo-ausejo",
-"CRA Vista la Hez · Ausejo",
-[
-42.341605,
--2.165638
-],
-1,
-69
-],
-[
-"c-cra-vista-la-hez-el-villar-el-villar-de-arnedo",
-"CRA Vista la Hez · El Villar",
-[
-42.32165,
--2.098258
-],
-1,
-43
-],
-[
-"c-cra-vista-la-hez-alcanadre-alcanadre",
-"CRA Vista la Hez · Alcanadre",
-[
-42.404806,
--2.117299
-],
-1,
-24
-]
-]
-},
-{
-"z": "baja",
-"c": "may",
-"s": "AB",
-"l": [
-[
-"m-antolin-onate-domusvi-quel-quel",
-"Antolín Oñate (DomusVi Quel)",
-[
-42.250772,
--2.056486
-],
-2,
-39
-]
-]
-},
-{
-"z": "baja",
 "c": "may",
 "s": "AC",
 "l": [
@@ -101,16 +47,6 @@ null,
 ],
 null,
 40
-],
-[
-"m-hogar-municipal-cervera-del-rio-alhama",
-"Hogar municipal",
-[
-42.0058,
--1.9555
-],
-null,
-null
 ]
 ]
 },
@@ -128,80 +64,6 @@ null
 ],
 null,
 30
-],
-[
-"m-centro-de-participacion-activa-rincon-de-soto",
-"Centro de participación activa",
-[
-42.242482,
--1.847191
-],
-2,
-null
-]
-]
-},
-{
-"z": "baja",
-"c": "may",
-"s": "CD",
-"l": [
-[
-"m-centro-de-dia-cuenca-del-cidacos-autol",
-"Centro de día Cuenca del Cidacos",
-[
-42.216917,
--2.001066
-],
-1,
-null
-],
-[
-"m-centro-de-participacion-activa-autol",
-"Centro de participación activa",
-[
-42.216917,
--2.001066
-],
-1,
-null
-],
-[
-"m-nuestra-senora-de-yerga-autol",
-"Nuestra Señora de Yerga",
-[
-42.214112,
--2.004713
-],
-2,
-39
-]
-]
-},
-{
-"z": "baja",
-"c": "may",
-"s": "CE",
-"l": [
-[
-"m-hogar-municipal-de-ocon-pipaona-de-ocon",
-"Hogar municipal de Ocón",
-[
-42.314321,
--2.221463
-],
-2,
-null
-],
-[
-"m-residencia-de-ausejo-ausejo",
-"Residencia de Ausejo",
-[
-42.3437,
--2.1676
-],
-null,
-null
 ]
 ]
 }
