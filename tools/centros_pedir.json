@@ -1,87 +1,6 @@
 [
 {
 "z": "alta",
-"c": "col",
-"s": "NB",
-"l": [
-[
-"c-ies-valle-del-oja-santo-domingo-de-la-calzada",
-"IES Valle del Oja",
-[
-42.435186,
--2.952078
-],
-1,
-426
-],
-[
-"c-ceip-beato-jeronimo-hermosilla-santo-domingo-de-la-calzada",
-"CEIP Beato Jerónimo Hermosilla",
-[
-42.441783,
--2.953558
-],
-1,
-389
-]
-]
-},
-{
-"z": "alta",
-"c": "col",
-"s": "NF",
-"l": [
-[
-"c-cra-cuenca-del-najerilla-alesanco-alesanco",
-"CRA Cuenca del Najerilla · Alesanco",
-[
-42.412161,
--2.817457
-],
-1,
-36
-],
-[
-"c-cra-cuenca-del-najerilla-hormilla-hormilla",
-"CRA Cuenca del Najerilla · Hormilla",
-[
-42.438736,
--2.772546
-],
-1,
-34
-]
-]
-},
-{
-"z": "alta",
-"c": "may",
-"s": "NB",
-"l": [
-[
-"m-hospital-del-santo-santo-domingo-de-la-calzada",
-"Hospital del Santo",
-[
-42.4407,
--2.9536
-],
-null,
-66
-],
-[
-"m-centro-de-dia-de-santo-domingo-santo-domingo-de-la-calzada",
-"Centro de día de Santo Domingo",
-[
-42.440554,
--2.94725
-],
-2,
-null
-]
-]
-},
-{
-"z": "alta",
 "c": "may",
 "s": "NE",
 "l": [
@@ -94,33 +13,6 @@ null
 ],
 1,
 74
-]
-]
-},
-{
-"z": "alta",
-"c": "may",
-"s": "NA",
-"l": [
-[
-"m-centro-de-participacion-activa-najera",
-"Centro de participación activa",
-[
-42.421003,
--2.730424
-],
-2,
-null
-],
-[
-"m-residencia-de-najera-najera",
-"Residencia de Nájera",
-[
-42.4208,
--2.733939
-],
-2,
-100
 ]
 ]
 },
@@ -142,127 +34,39 @@ null,
 ]
 },
 {
-"z": "alta",
-"c": "may",
-"s": "HB",
-"l": [
-[
-"m-centro-de-dia-de-casalarreina-casalarreina",
-"Centro de día de Casalarreina",
-[
-42.547773,
--2.913375
-],
-1,
-20
-],
-[
-"m-centro-de-dia-de-castanares-castanares-de-rioja",
-"Centro de día de Castañares",
-[
-42.511836,
--2.930002
-],
-1,
-null
-]
-]
-},
-{
-"z": "alta",
-"c": "may",
-"s": "HC",
-"l": [
-[
-"m-virgen-de-los-remedios-san-vicente-de-la-sonsierra",
-"Virgen de los Remedios",
-[
-42.565017,
--2.760911
-],
-1,
-38
-]
-]
-},
-{
-"z": "alta",
-"c": "may",
-"s": "HA",
-"l": [
-[
-"m-los-jazmines-haro",
-"Los Jazmines",
-[
-42.56916,
--2.845352
-],
-1,
-140
-],
-[
-"m-hogar-madre-de-dios-haro",
-"Hogar Madre de Dios",
-[
-42.567609,
--2.85659
-],
-2,
-91
-]
-]
-},
-{
-"z": "alta",
-"c": "may",
-"s": "ND",
-"l": [
-[
-"m-hermanos-sanchez-torres-anguiano",
-"Hermanos Sánchez Torres",
-[
-42.264108,
--2.764404
-],
-2,
-66
-],
-[
-"m-centro-de-dia-de-badaran-badaran",
-"Centro de día de Badarán",
-[
-42.367878,
--2.80935
-],
-2,
-null
-]
-]
-},
-{
 "z": "baja",
 "c": "col",
-"s": "AB",
+"s": "CE",
 "l": [
 [
-"c-ceip-saenz-de-tejada-quel",
-"CEIP Sáenz de Tejada",
+"c-cra-vista-la-hez-ausejo-ausejo",
+"CRA Vista la Hez · Ausejo",
 [
-42.228152,
--2.052493
+42.341605,
+-2.165638
 ],
 1,
-136
+69
 ],
 [
-"c-cra-alto-cidacos-arnedillo-arnedillo",
-"CRA Alto Cidacos · Arnedillo",
+"c-cra-vista-la-hez-el-villar-el-villar-de-arnedo",
+"CRA Vista la Hez · El Villar",
 [
-42.209092,
--2.240523
+42.32165,
+-2.098258
 ],
 1,
-16
+43
+],
+[
+"c-cra-vista-la-hez-alcanadre-alcanadre",
+"CRA Vista la Hez · Alcanadre",
+[
+42.404806,
+-2.117299
+],
+1,
+24
 ]
 ]
 },
@@ -280,33 +84,6 @@ null
 ],
 2,
 39
-]
-]
-},
-{
-"z": "baja",
-"c": "may",
-"s": "CA",
-"l": [
-[
-"m-residencia-de-calahorra-calahorra",
-"Residencia de Calahorra",
-[
-42.309531,
--1.967739
-],
-2,
-151
-],
-[
-"m-centro-de-participacion-activa-calahorra",
-"Centro de participación activa",
-[
-42.302708,
--1.97149
-],
-1,
-null
 ]
 ]
 },
@@ -340,126 +117,8 @@ null
 {
 "z": "baja",
 "c": "may",
-"s": "CB",
-"l": [
-[
-"m-ntra-sra-del-pilar-y-san-jorge-alfaro",
-"Ntra. Sra. del Pilar y San Jorge",
-[
-42.1786,
--1.7492
-],
-null,
-72
-],
-[
-"m-centro-de-dia-de-alfaro-alfaro",
-"Centro de día de Alfaro",
-[
-42.182675,
--1.751702
-],
-2,
-30
-]
-]
-},
-{
-"z": "baja",
-"c": "may",
-"s": "CD",
-"l": [
-[
-"m-nuestra-senora-de-yerga-autol",
-"Nuestra Señora de Yerga",
-[
-42.214112,
--2.004713
-],
-2,
-39
-],
-[
-"m-centro-de-dia-cuenca-del-cidacos-autol",
-"Centro de día Cuenca del Cidacos",
-[
-42.216917,
--2.001066
-],
-1,
-null
-]
-]
-},
-{
-"z": "baja",
-"c": "may",
-"s": "CE",
-"l": [
-[
-"m-residencia-de-ausejo-ausejo",
-"Residencia de Ausejo",
-[
-42.3437,
--2.1676
-],
-null,
-null
-],
-[
-"m-hogar-municipal-de-ocon-pipaona-de-ocon",
-"Hogar municipal de Ocón",
-[
-42.314321,
--2.221463
-],
-2,
-null
-]
-]
-},
-{
-"z": "baja",
-"c": "col",
-"s": "CE",
-"l": [
-[
-"c-cra-vista-la-hez-ausejo-ausejo",
-"CRA Vista la Hez · Ausejo",
-[
-42.341605,
--2.165638
-],
-1,
-69
-],
-[
-"c-cra-vista-la-hez-el-villar-el-villar-de-arnedo",
-"CRA Vista la Hez · El Villar",
-[
-42.32165,
--2.098258
-],
-1,
-43
-]
-]
-},
-{
-"z": "baja",
-"c": "may",
 "s": "CC",
 "l": [
-[
-"m-centro-de-participacion-activa-rincon-de-soto",
-"Centro de participación activa",
-[
-42.242482,
--1.847191
-],
-2,
-null
-],
 [
 "m-centro-de-dia-de-aldeanueva-nuevo-aldeanueva-de-ebro",
 "Centro de día de Aldeanueva (nuevo)",
@@ -469,6 +128,80 @@ null
 ],
 null,
 30
+],
+[
+"m-centro-de-participacion-activa-rincon-de-soto",
+"Centro de participación activa",
+[
+42.242482,
+-1.847191
+],
+2,
+null
+]
+]
+},
+{
+"z": "baja",
+"c": "may",
+"s": "CD",
+"l": [
+[
+"m-centro-de-dia-cuenca-del-cidacos-autol",
+"Centro de día Cuenca del Cidacos",
+[
+42.216917,
+-2.001066
+],
+1,
+null
+],
+[
+"m-centro-de-participacion-activa-autol",
+"Centro de participación activa",
+[
+42.216917,
+-2.001066
+],
+1,
+null
+],
+[
+"m-nuestra-senora-de-yerga-autol",
+"Nuestra Señora de Yerga",
+[
+42.214112,
+-2.004713
+],
+2,
+39
+]
+]
+},
+{
+"z": "baja",
+"c": "may",
+"s": "CE",
+"l": [
+[
+"m-hogar-municipal-de-ocon-pipaona-de-ocon",
+"Hogar municipal de Ocón",
+[
+42.314321,
+-2.221463
+],
+2,
+null
+],
+[
+"m-residencia-de-ausejo-ausejo",
+"Residencia de Ausejo",
+[
+42.3437,
+-2.1676
+],
+null,
+null
 ]
 ]
 }

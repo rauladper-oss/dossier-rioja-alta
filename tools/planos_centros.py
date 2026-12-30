@@ -231,5 +231,5 @@ def zona(q):
 os.makedirs("salidas", exist_ok=True)
 with ThreadPoolExecutor(1) as ex:
     list(ex.map(zona, json.load(open("tools/centros_pedir.json"))))
-json.dump(OUT, open("salidas/centros2.json", "w"), ensure_ascii=False)
+json.dump(OUT, open("salidas/centros3.json", "w"), ensure_ascii=False)
 print(len(OUT), LOG[-10:])
